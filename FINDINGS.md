@@ -1,6 +1,6 @@
 # Join Domain — authored native clustering audit
 
-Every one of144 native CPU runs has at least one unsupported active candidate under the frozen domain checks. In112/144 runs, a selected merge itself is unsupported. All144 runs nevertheless return a complete five-leaf tree; no native exception occurs. These are observations on72 authored five-box contexts (six geometric templates × three scales × four input orders), each in float32/float64, not learned embeddings, natural prompt frequencies or a reproduction of the paper's17model benchmark.
+Every one of144 original macOS native CPU runs has at least one unsupported active candidate under the frozen domain checks. In112/144 runs, a selected merge itself is unsupported. All144 runs nevertheless return a complete five-leaf tree; no native exception occurs. These are observations on72 authored five-box contexts (six geometric templates × three scales × four input orders), each in float32/float64, not learned embeddings, natural prompt frequencies or a reproduction of the paper's17model benchmark.
 
 | Frozen endpoint | Observed |
 |---|---:|
@@ -36,3 +36,7 @@ The checker also verifies4,320 exact hard candidate records,2,880 native candida
 Case13, separated boxes at scale1/16 in ABCDE order: nativefloat64 selects NaN priorities in the first three merges, yet returns a complete tree. Native multiscale weakness AUC is3; exact hard and Ward each1. Case1, nested boxes at scale1/16: nativefloat32/float64 AUC3/0; exact hard/Ward each3. Case27, touching boxes at scale1/16 in EDCBA order, illustrates a finite active priority ordering anomaly after a NaN merge. These examples were chosen for the interface after evaluation; they did not determine the frozen cohort or endpoints.
 
 The weakness AUC sums counts over minimum sizes2..5, equivalently sum(size−1) over qualifying internal clusters. Nested clusters share leaves; this is not a count of distinct/disjoint weaknesses. No score pattern is a measured LLM response. No statistical confidence interval or natural population estimate applies. Small authored geometry can locate implementation boundaries, but it cannot establish their prevalence in learned768-dimensional boxes or overturn the paper's aggregate benchmark results. Released checkpoints and full training were not run; the README's empty checkpoint placeholder remains unfilled. No author/contact/admission claim follows.
+
+## Linux portability failure and diagnostic amendment
+
+The first Linux strict fresh comparison failed: original Mac float32 order-variable groups18, observed Linux17. Its saved-record independent math comparisons found488final-priority mismatches versus480locally; those are implementation/reference sensitivity findings, not matching results. The first raw temporary Linux outputs were not retained on assertion exit; the provider log is retained. New diagnostic runs follow PORTABILITY_AMENDMENT.md, preserving full raw outputs and every cross-environment difference, requiring unchanged hard/Ward controls and comparing the two new runs. These diagnostics do not establish native cross-platform reproduction. The application displays the original Mac evidence.

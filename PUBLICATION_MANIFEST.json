@@ -4,8 +4,8 @@
   "files": [
     {
       "file": ".github/workflows/pages.yml",
-      "bytes": 1410,
-      "sha256": "1c9b333fa8ab0a44f55be1494b2621e47caf80603b9c66b29965760eed78b41a"
+      "bytes": 1668,
+      "sha256": "34458034280249817c7deff5a8ace2949cecc6b6cd68e3ff6084121b69562aa6"
     },
     {
       "file": ".gitignore",
@@ -19,13 +19,13 @@
     },
     {
       "file": "DEVIATIONS.md",
-      "bytes": 1375,
-      "sha256": "07bdbb26669b8b550285bcca332577aa82f039eb543decbcf4fb4abd1be1b3d5"
+      "bytes": 1805,
+      "sha256": "1e4c3c05e603ff2794c8e5b5ea8fc64b7e040444a46e829f8bc31ef1ec860288"
     },
     {
       "file": "FINDINGS.md",
-      "bytes": 6042,
-      "sha256": "aa0f9fc4726a9b3b2c94cc254490291006d67f60a3c81eb2c262b27af9ce20f4"
+      "bytes": 6822,
+      "sha256": "0a9529699673b7a1b1d2de7606e7628780fa6cbf9dd1dc75f969b078a73d206e"
     },
     {
       "file": "LICENSE",
@@ -38,14 +38,19 @@
       "sha256": "03bfa6466fa09c4883db2f38c87f975988a2db0ede1dd819857ab0ab9b9a812b"
     },
     {
+      "file": "PORTABILITY_AMENDMENT.md",
+      "bytes": 2381,
+      "sha256": "6957ab7429c74d82d09d604b69d057b5b96766e0a8be8339a277d5afa33d3c9c"
+    },
+    {
       "file": "PROTOCOL.md",
       "bytes": 11510,
       "sha256": "21e3f3829ad95138d3d77c13a6b60aa7f02d097aafd88d3bba6296d81bc38b86"
     },
     {
       "file": "QA.md",
-      "bytes": 2672,
-      "sha256": "3c9bcdda9117552e3d45f106b254d3d0c1092b640590e92bdb69e3b57ef4bd47"
+      "bytes": 2942,
+      "sha256": "916f1577b93e5b020b91d280cd80eca81a963a9a49263735fe7fab20918d939c"
     },
     {
       "file": "READING.md",
@@ -54,8 +59,8 @@
     },
     {
       "file": "README.md",
-      "bytes": 3019,
-      "sha256": "bcc51898e0f5aa22afdf0add1b132139efb4000f36a034c53a6282fa508ca036"
+      "bytes": 3511,
+      "sha256": "fb090ef23cfaa5066ea429b8290b40abbcc6fa2f80bee7b53435c65d13dc144a"
     },
     {
       "file": "SOURCES.md",
@@ -176,6 +181,11 @@
       "file": "research/native.py",
       "bytes": 5466,
       "sha256": "a8fef3d7189e8628f3b0712f066a9de8496b5897964c0b29e11281ecde77a443"
+    },
+    {
+      "file": "research/portability_check.py",
+      "bytes": 3664,
+      "sha256": "577bf3b3f0e87ad498e8c946b12a7fa1684b32f3c66f31985a714f203747e7bd"
     },
     {
       "file": "research/study.py",
@@ -559,8 +569,8 @@
     },
     {
       "file": "src/index.html",
-      "bytes": 9468,
-      "sha256": "eb10531d865b28d082ed7f1b125cc864d1da6f0d15d185e294d469d8ee6b7d3e"
+      "bytes": 9624,
+      "sha256": "872f78bd82a892b452e130ed6e38da8bc3b264b09a8f4fd8c58c486eea34465e"
     },
     {
       "file": "src/style.css",
@@ -999,8 +1009,8 @@
     },
     {
       "file": "website/index.html",
-      "bytes": 9468,
-      "sha256": "eb10531d865b28d082ed7f1b125cc864d1da6f0d15d185e294d469d8ee6b7d3e"
+      "bytes": 9624,
+      "sha256": "872f78bd82a892b452e130ed6e38da8bc3b264b09a8f4fd8c58c486eea34465e"
     },
     {
       "file": "website/style.css",

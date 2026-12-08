@@ -27,8 +27,15 @@ jobs:
           python3 -m pip install --extra-index-url https://download.pytorch.org/whl/cpu -r requirements.lock.txt
           python3 research/check.py --report analysis/ci-independent-validation.json
           python3 research/controls.py
-          python3 research/fresh_check.py
+          python3 research/portability_check.py
           python3 build.py
+      - name: Retain complete portability evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: portability-${{ github.run_attempt }}
+          path: analysis/portability
+          if-no-files-found: warn
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
