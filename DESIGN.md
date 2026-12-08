@@ -1,0 +1,11 @@
+# Join Domain — interface decisions
+
+Build a geometry audit bench, led by an actual native NaN merge and the distinction between a completed tree and valid priority arithmetic. Headline “A merge needs a valid number.” Show112/144 selected-unsupported runs and15/72 dtype differences with the authored-box caveat adjacent. No endorsement or pretrained-model inference claim.
+
+Use a crisp drafting-sheet visual language: near-white paper, navy ink, burnt-orange unsupported-domain markers, thin coordinate grid, small square corners and tabular numbers. Avoid gradients/cards/badges unrelated to evidence. Actual5box overlays and saved merge-tree SVGs explain the computation. Labels include stable IDs/scores/units and table alternatives. Mobile diagrams show complete extents with larger SVG text; wide evidence tables get labeled focusable overflow regions.
+
+Three views: Candidate audit (saved stage and pair primitives), Tree & counts (native/control tree plus each node's mean/weakness/AUC contribution), Evidence (72savedcontexts/filter/search). Compare Native32/64, exact hard, Ward centers and gated32/64 with clear kernel/status explanations. A method selection changes actual saved trace/tree/metrics. User-selected alternate candidate is inspection only, never a recomputed merge or intervention.
+
+Defaultcase13/native64/stage1. Opencase1 for dtype sensitivity, case27 for a finite active subset after a NaN entered the heap. Mark these as post-evaluation interface examples. The gate switches atstage1 in everycohortcase; make that limitation visible. Preserve source NaN strings and raw numerical disagreements. No claim of semantic improvement.
+
+Use user-started finite four-stage playback with pause/end/visibility/view-change stopping, keyboard stage range and previous/next buttons. Deep links encodecase/method/stage/view/pair/node. JSON exports complete saved case and selection with separate raw/fetched hashes. CSV includes all selected-method stages and marks candidate versus merge rows. Validate real downloads. Loading, case/probe invalid, no matching results,503/index/checksum/retry states are mandatory. Scope automated/manual accessibility and performance evidence honestly; do not imply a spoken-reader audit.
