@@ -1,0 +1,38 @@
+{
+  "views": [
+    "audit",
+    "tree",
+    "evidence"
+  ],
+  "all_six_methods": true,
+  "candidate_space_focus": "preserved; solid visible outline",
+  "deep_link_pair_plus_encoded_and_reloaded": true,
+  "node_example": "AB mean1/2 cutoff1 AUCcontribution1",
+  "play_auto_stop_stage": 4,
+  "filters": {
+    "dtype": 15,
+    "selected64": 56,
+    "auc64_hard_difference": 32
+  },
+  "empty_reset": true,
+  "show_more": 72,
+  "invalid_case0": true,
+  "all_three_error_retry_fixtures": true,
+  "phone": [
+    390,
+    844
+  ],
+  "document_width": 390,
+  "keyboard_scroll": {
+    "left": 40,
+    "client": 354,
+    "scroll": 720
+  },
+  "native_zoom_observed_effect": false,
+  "manual_gaps": [
+    "200%zoom",
+    "OS reducedmotion",
+    "spokenreader",
+    "fullkeyboard"
+  ]
+}

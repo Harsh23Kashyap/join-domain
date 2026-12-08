@@ -1,0 +1,28 @@
+{
+  "clean_runs": 2,
+  "scientific_files": 74,
+  "all_scientific_bytes_match": true,
+  "originals_preserved": true,
+  "exact_and_tolerant_checks_passed": true,
+  "runs": [
+    {
+      "exact_trees_flags_and_hard_fields_match": true,
+      "native_numeric_tolerances_match": true,
+      "all_scientific_bytes_match": true,
+      "floats": 33829,
+      "max_absolute_error": 0.0,
+      "independent_finite_primitive_mismatches": 480,
+      "independent_finite_active_order_mismatches": 14
+    },
+    {
+      "exact_trees_flags_and_hard_fields_match": true,
+      "native_numeric_tolerances_match": true,
+      "all_scientific_bytes_match": true,
+      "floats": 33829,
+      "max_absolute_error": 0.0,
+      "independent_finite_primitive_mismatches": 480,
+      "independent_finite_active_order_mismatches": 14
+    }
+  ],
+  "seconds": 3.8663325829984387
+}

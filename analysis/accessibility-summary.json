@@ -1,0 +1,54 @@
+{
+  "reports": {
+    "axe-desktop-audit-final.json": {
+      "violations": 0,
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 16
+        }
+      ]
+    },
+    "axe-desktop-evidence-final.json": {
+      "violations": 0,
+      "incomplete": []
+    },
+    "axe-desktop-tree-final.json": {
+      "violations": 0,
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 9
+        }
+      ]
+    },
+    "axe-phone-audit-final.json": {
+      "violations": 0,
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 29
+        }
+      ]
+    },
+    "axe-phone-evidence-final.json": {
+      "violations": 0,
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 75
+        }
+      ]
+    },
+    "axe-phone-tree-final.json": {
+      "violations": 0,
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 17
+        }
+      ]
+    }
+  },
+  "scope": "Scoped header/main/footer, three desktop and three390pxphone views; SVG/clipped-table contrast incompletes remain; no exhaustive/spoken-reader claim."
+}

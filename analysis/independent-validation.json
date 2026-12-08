@@ -1,0 +1,6849 @@
+{
+  "passed_saved_record_integrity_and_exact_checks": true,
+  "contexts": 72,
+  "native_runs": 144,
+  "independent_native_heap_replays": 144,
+  "exact_hard_candidate_records": 4320,
+  "native_candidate_records": 2880,
+  "complete_metric_records": 432,
+  "finite_primitive_comparisons": 16550,
+  "numeric_mismatches": [
+    {
+      "context": 1,
+      "dtype": "float32",
+      "stage": 1,
+      "pair": [
+        "A",
+        "E"
+      ],
+      "field": "priority",
+      "native": -17.000919342041016,
+      "independent": -36.31372999189364,
+      "absolute_error": 19.312810649852622,
+      "tolerance": 0.001
+    },
+    {
+      "context": 1,
+      "dtype": "float32",
+      "stage": 1,
+      "pair": [
+        "B",
+        "D"
+      ],
+      "field": "priority",
+      "native": -16.752601623535156,
+      "independent": -36.72870582638816,
+      "absolute_error": 19.976104202853,
+      "tolerance": 0.001
+    },
+    {
+      "context": 1,
+      "dtype": "float32",
+      "stage": 1,
+      "pair": [
+        "B",
+        "E"
+      ],
+      "field": "priority",
+      "native": -18.6103572845459,
+      "independent": -37.613012976023896,
+      "absolute_error": 19.002655691477997,
+      "tolerance": 0.001
+    },
+    {
+      "context": 1,
+      "dtype": "float32",
+      "stage": 2,
+      "pair": [
+        "B",
+        "D"
+      ],
+      "field": "priority",
+      "native": -16.752601623535156,
+      "independent": -36.72870582638816,
+      "absolute_error": 19.976104202853,
+      "tolerance": 0.001
+    },
+    {
+      "context": 1,
+      "dtype": "float32",
+      "stage": 2,
+      "pair": [
+        "B",
+        "E"
+      ],
+      "field": "priority",
+      "native": -18.6103572845459,
+      "independent": -37.613012976023896,
+      "absolute_error": 19.002655691477997,
+      "tolerance": 0.001
+    },
+    {
+      "context": 1,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "A",
+        "B"
+      ],
+      "field": "priority",
+      "native": -17.93923440923916,
+      "independent": -37.11926826908074,
+      "absolute_error": 19.180033859841583,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 1,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "A",
+        "C"
+      ],
+      "field": "priority",
+      "native": -18.201108704754486,
+      "independent": -38.337990840618616,
+      "absolute_error": 20.13688213586413,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 1,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "A",
+        "E"
+      ],
+      "field": "priority",
+      "native": -19.35608570111047,
+      "independent": -36.31372999189364,
+      "absolute_error": 16.95764429078317,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 1,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "B",
+        "D"
+      ],
+      "field": "priority",
+      "native": -18.643108008737116,
+      "independent": -39.56191917044438,
+      "absolute_error": 20.91881116170726,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 1,
+      "dtype": "float64",
+      "stage": 2,
+      "pair": [
+        "A",
+        "B"
+      ],
+      "field": "priority",
+      "native": -17.93923440923916,
+      "independent": -37.11926826908074,
+      "absolute_error": 19.180033859841583,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 1,
+      "dtype": "float64",
+      "stage": 2,
+      "pair": [
+        "A",
+        "C"
+      ],
+      "field": "priority",
+      "native": -18.201108704754486,
+      "independent": -38.337990840618616,
+      "absolute_error": 20.13688213586413,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 1,
+      "dtype": "float64",
+      "stage": 3,
+      "pair": [
+        "A",
+        "B"
+      ],
+      "field": "priority",
+      "native": -17.93923440923916,
+      "independent": -37.11926826908074,
+      "absolute_error": 19.180033859841583,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 2,
+      "dtype": "float32",
+      "stage": 1,
+      "pair": [
+        "B",
+        "D"
+      ],
+      "field": "priority",
+      "native": -16.752601623535156,
+      "independent": -36.72870582638816,
+      "absolute_error": 19.976104202853,
+      "tolerance": 0.001
+    },
+    {
+      "context": 2,
+      "dtype": "float32",
+      "stage": 1,
+      "pair": [
+        "B",
+        "E"
+      ],
+      "field": "priority",
+      "native": -18.6103572845459,
+      "independent": -37.613012976023896,
+      "absolute_error": 19.002655691477997,
+      "tolerance": 0.001
+    },
+    {
+      "context": 2,
+      "dtype": "float32",
+      "stage": 1,
+      "pair": [
+        "E",
+        "A"
+      ],
+      "field": "priority",
+      "native": -17.000919342041016,
+      "independent": -36.31372999189364,
+      "absolute_error": 19.312810649852622,
+      "tolerance": 0.001
+    },
+    {
+      "context": 2,
+      "dtype": "float32",
+      "stage": 2,
+      "pair": [
+        "E",
+        "A"
+      ],
+      "field": "priority",
+      "native": -17.000919342041016,
+      "independent": -36.31372999189364,
+      "absolute_error": 19.312810649852622,
+      "tolerance": 0.001
+    },
+    {
+      "context": 2,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "B",
+        "D"
+      ],
+      "field": "priority",
+      "native": -18.643108008737116,
+      "independent": -39.56191917044438,
+      "absolute_error": 20.91881116170726,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 2,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "B",
+        "A"
+      ],
+      "field": "priority",
+      "native": -17.93923440923916,
+      "independent": -37.11926826908074,
+      "absolute_error": 19.180033859841583,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 2,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "C",
+        "A"
+      ],
+      "field": "priority",
+      "native": -18.201108704754486,
+      "independent": -38.337990840618616,
+      "absolute_error": 20.13688213586413,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 2,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "E",
+        "A"
+      ],
+      "field": "priority",
+      "native": -19.35608570111047,
+      "independent": -36.31372999189364,
+      "absolute_error": 16.95764429078317,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 2,
+      "dtype": "float64",
+      "stage": 2,
+      "pair": [
+        "B",
+        "A"
+      ],
+      "field": "priority",
+      "native": -17.93923440923916,
+      "independent": -37.11926826908074,
+      "absolute_error": 19.180033859841583,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 2,
+      "dtype": "float64",
+      "stage": 2,
+      "pair": [
+        "C",
+        "A"
+      ],
+      "field": "priority",
+      "native": -18.201108704754486,
+      "independent": -38.337990840618616,
+      "absolute_error": 20.13688213586413,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 2,
+      "dtype": "float64",
+      "stage": 3,
+      "pair": [
+        "B",
+        "A"
+      ],
+      "field": "priority",
+      "native": -17.93923440923916,
+      "independent": -37.11926826908074,
+      "absolute_error": 19.180033859841583,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 3,
+      "dtype": "float32",
+      "stage": 1,
+      "pair": [
+        "E",
+        "B"
+      ],
+      "field": "priority",
+      "native": -18.6103572845459,
+      "independent": -37.613012976023896,
+      "absolute_error": 19.002655691477997,
+      "tolerance": 0.001
+    },
+    {
+      "context": 3,
+      "dtype": "float32",
+      "stage": 1,
+      "pair": [
+        "E",
+        "A"
+      ],
+      "field": "priority",
+      "native": -17.000919342041016,
+      "independent": -36.31372999189364,
+      "absolute_error": 19.312810649852622,
+      "tolerance": 0.001
+    },
+    {
+      "context": 3,
+      "dtype": "float32",
+      "stage": 1,
+      "pair": [
+        "D",
+        "B"
+      ],
+      "field": "priority",
+      "native": -16.752601623535156,
+      "independent": -36.72870582638816,
+      "absolute_error": 19.976104202853,
+      "tolerance": 0.001
+    },
+    {
+      "context": 3,
+      "dtype": "float32",
+      "stage": 2,
+      "pair": [
+        "E",
+        "A"
+      ],
+      "field": "priority",
+      "native": -17.000919342041016,
+      "independent": -36.31372999189364,
+      "absolute_error": 19.312810649852622,
+      "tolerance": 0.001
+    },
+    {
+      "context": 3,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "E",
+        "A"
+      ],
+      "field": "priority",
+      "native": -19.35608570111047,
+      "independent": -36.31372999189364,
+      "absolute_error": 16.95764429078317,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 3,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "D",
+        "B"
+      ],
+      "field": "priority",
+      "native": -18.643108008737116,
+      "independent": -39.56191917044438,
+      "absolute_error": 20.91881116170726,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 3,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "C",
+        "A"
+      ],
+      "field": "priority",
+      "native": -18.201108704754486,
+      "independent": -38.337990840618616,
+      "absolute_error": 20.13688213586413,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 3,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "B",
+        "A"
+      ],
+      "field": "priority",
+      "native": -17.93923440923916,
+      "independent": -37.11926826908074,
+      "absolute_error": 19.180033859841583,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 3,
+      "dtype": "float64",
+      "stage": 2,
+      "pair": [
+        "C",
+        "A"
+      ],
+      "field": "priority",
+      "native": -18.201108704754486,
+      "independent": -38.337990840618616,
+      "absolute_error": 20.13688213586413,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 3,
+      "dtype": "float64",
+      "stage": 2,
+      "pair": [
+        "B",
+        "A"
+      ],
+      "field": "priority",
+      "native": -17.93923440923916,
+      "independent": -37.11926826908074,
+      "absolute_error": 19.180033859841583,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 3,
+      "dtype": "float64",
+      "stage": 3,
+      "pair": [
+        "B",
+        "A"
+      ],
+      "field": "priority",
+      "native": -17.93923440923916,
+      "independent": -37.11926826908074,
+      "absolute_error": 19.180033859841583,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 4,
+      "dtype": "float32",
+      "stage": 1,
+      "pair": [
+        "A",
+        "E"
+      ],
+      "field": "priority",
+      "native": -17.000919342041016,
+      "independent": -36.31372999189364,
+      "absolute_error": 19.312810649852622,
+      "tolerance": 0.001
+    },
+    {
+      "context": 4,
+      "dtype": "float32",
+      "stage": 1,
+      "pair": [
+        "E",
+        "B"
+      ],
+      "field": "priority",
+      "native": -18.6103572845459,
+      "independent": -37.613012976023896,
+      "absolute_error": 19.002655691477997,
+      "tolerance": 0.001
+    },
+    {
+      "context": 4,
+      "dtype": "float32",
+      "stage": 1,
+      "pair": [
+        "B",
+        "D"
+      ],
+      "field": "priority",
+      "native": -16.752601623535156,
+      "independent": -36.72870582638816,
+      "absolute_error": 19.976104202853,
+      "tolerance": 0.001
+    },
+    {
+      "context": 4,
+      "dtype": "float32",
+      "stage": 2,
+      "pair": [
+        "E",
+        "B"
+      ],
+      "field": "priority",
+      "native": -18.6103572845459,
+      "independent": -37.613012976023896,
+      "absolute_error": 19.002655691477997,
+      "tolerance": 0.001
+    },
+    {
+      "context": 4,
+      "dtype": "float32",
+      "stage": 2,
+      "pair": [
+        "B",
+        "D"
+      ],
+      "field": "priority",
+      "native": -16.752601623535156,
+      "independent": -36.72870582638816,
+      "absolute_error": 19.976104202853,
+      "tolerance": 0.001
+    },
+    {
+      "context": 4,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "A",
+        "C"
+      ],
+      "field": "priority",
+      "native": -18.201108704754486,
+      "independent": -38.337990840618616,
+      "absolute_error": 20.13688213586413,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 4,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "A",
+        "E"
+      ],
+      "field": "priority",
+      "native": -19.35608570111047,
+      "independent": -36.31372999189364,
+      "absolute_error": 16.95764429078317,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 4,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "A",
+        "B"
+      ],
+      "field": "priority",
+      "native": -17.93923440923916,
+      "independent": -37.11926826908074,
+      "absolute_error": 19.180033859841583,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 4,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "B",
+        "D"
+      ],
+      "field": "priority",
+      "native": -18.643108008737116,
+      "independent": -39.56191917044438,
+      "absolute_error": 20.91881116170726,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 4,
+      "dtype": "float64",
+      "stage": 2,
+      "pair": [
+        "A",
+        "C"
+      ],
+      "field": "priority",
+      "native": -18.201108704754486,
+      "independent": -38.337990840618616,
+      "absolute_error": 20.13688213586413,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 4,
+      "dtype": "float64",
+      "stage": 2,
+      "pair": [
+        "A",
+        "B"
+      ],
+      "field": "priority",
+      "native": -17.93923440923916,
+      "independent": -37.11926826908074,
+      "absolute_error": 19.180033859841583,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 4,
+      "dtype": "float64",
+      "stage": 3,
+      "pair": [
+        "A",
+        "B"
+      ],
+      "field": "priority",
+      "native": -17.93923440923916,
+      "independent": -37.11926826908074,
+      "absolute_error": 19.180033859841583,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 18,
+      "dtype": "float32",
+      "stage": 2,
+      "pair": [
+        "D",
+        "BC"
+      ],
+      "field": "priority",
+      "native": -5.488239288330078,
+      "independent": -5.4870386691803015,
+      "absolute_error": 0.0012006191497766494,
+      "tolerance": 0.001
+    },
+    {
+      "context": 18,
+      "dtype": "float32",
+      "stage": 3,
+      "pair": [
+        "D",
+        "BC"
+      ],
+      "field": "priority",
+      "native": -5.488239288330078,
+      "independent": -5.4870386691803015,
+      "absolute_error": 0.0012006191497766494,
+      "tolerance": 0.001
+    },
+    {
+      "context": 22,
+      "dtype": "float32",
+      "stage": 2,
+      "pair": [
+        "D",
+        "BC"
+      ],
+      "field": "priority",
+      "native": -2.7119503021240234,
+      "independent": -2.7099055324955152,
+      "absolute_error": 0.0020447696285081918,
+      "tolerance": 0.001
+    },
+    {
+      "context": 22,
+      "dtype": "float32",
+      "stage": 2,
+      "pair": [
+        "A",
+        "BC"
+      ],
+      "field": "priority",
+      "native": -2.7119503021240234,
+      "independent": -2.7099055324955152,
+      "absolute_error": 0.0020447696285081918,
+      "tolerance": 0.001
+    },
+    {
+      "context": 22,
+      "dtype": "float32",
+      "stage": 3,
+      "pair": [
+        "D",
+        "BC"
+      ],
+      "field": "priority",
+      "native": -2.7119503021240234,
+      "independent": -2.7099055324955152,
+      "absolute_error": 0.0020447696285081918,
+      "tolerance": 0.001
+    },
+    {
+      "context": 24,
+      "dtype": "float32",
+      "stage": 4,
+      "pair": [
+        "BD",
+        "ACE"
+      ],
+      "field": "priority",
+      "native": -1.8562860488891602,
+      "independent": -1.8626221487880645,
+      "absolute_error": 0.006336099898904379,
+      "tolerance": 0.001
+    },
+    {
+      "context": 25,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "A",
+        "B"
+      ],
+      "field": "priority",
+      "native": -7.1907385996510005,
+      "independent": -7.190769987744925,
+      "absolute_error": 3.138809392488895e-05,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 25,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "A",
+        "C"
+      ],
+      "field": "priority",
+      "native": -7.1907385996510005,
+      "independent": -7.190769987744925,
+      "absolute_error": 3.138809392488895e-05,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 25,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "A",
+        "D"
+      ],
+      "field": "priority",
+      "native": -5.657371930809792,
+      "independent": -5.657373108123453,
+      "absolute_error": 1.177313660782886e-06,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 25,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "B",
+        "C"
+      ],
+      "field": "priority",
+      "native": -5.657371930809792,
+      "independent": -5.657373108123453,
+      "absolute_error": 1.177313660782886e-06,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 25,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "B",
+        "D"
+      ],
+      "field": "priority",
+      "native": -7.1907385996510005,
+      "independent": -7.190769987744925,
+      "absolute_error": 3.138809392488895e-05,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 25,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "C",
+        "D"
+      ],
+      "field": "priority",
+      "native": -7.1907385996510005,
+      "independent": -7.190769987744925,
+      "absolute_error": 3.138809392488895e-05,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 25,
+      "dtype": "float64",
+      "stage": 2,
+      "pair": [
+        "C",
+        "D"
+      ],
+      "field": "priority",
+      "native": -7.1907385996510005,
+      "independent": -7.190769987744925,
+      "absolute_error": 3.138809392488895e-05,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 25,
+      "dtype": "float64",
+      "stage": 3,
+      "pair": [
+        "C",
+        "D"
+      ],
+      "field": "priority",
+      "native": -7.1907385996510005,
+      "independent": -7.190769987744925,
+      "absolute_error": 3.138809392488895e-05,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 26,
+      "dtype": "float32",
+      "stage": 4,
+      "pair": [
+        "BD",
+        "ACE"
+      ],
+      "field": "priority",
+      "native": -9.499557495117188,
+      "independent": -9.500845653250543,
+      "absolute_error": 0.0012881581333559211,
+      "tolerance": 0.001
+    },
+    {
+      "context": 26,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "B",
+        "C"
+      ],
+      "field": "priority",
+      "native": -5.657371930809792,
+      "independent": -5.657373108123453,
+      "absolute_error": 1.177313660782886e-06,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 26,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "B",
+        "D"
+      ],
+      "field": "priority",
+      "native": -7.1907385996510005,
+      "independent": -7.190769987744925,
+      "absolute_error": 3.138809392488895e-05,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 26,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "B",
+        "A"
+      ],
+      "field": "priority",
+      "native": -7.1907385996510005,
+      "independent": -7.190769987744925,
+      "absolute_error": 3.138809392488895e-05,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 26,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "C",
+        "D"
+      ],
+      "field": "priority",
+      "native": -7.1907385996510005,
+      "independent": -7.190769987744925,
+      "absolute_error": 3.138809392488895e-05,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 26,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "C",
+        "A"
+      ],
+      "field": "priority",
+      "native": -7.1907385996510005,
+      "independent": -7.190769987744925,
+      "absolute_error": 3.138809392488895e-05,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 26,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "D",
+        "A"
+      ],
+      "field": "priority",
+      "native": -5.657371930809792,
+      "independent": -5.657373108123453,
+      "absolute_error": 1.177313660782886e-06,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 26,
+      "dtype": "float64",
+      "stage": 2,
+      "pair": [
+        "C",
+        "A"
+      ],
+      "field": "priority",
+      "native": -7.1907385996510005,
+      "independent": -7.190769987744925,
+      "absolute_error": 3.138809392488895e-05,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 27,
+      "dtype": "float32",
+      "stage": 2,
+      "pair": [
+        "B",
+        "DE"
+      ],
+      "field": "priority",
+      "native": -9.709698677062988,
+      "independent": -9.708550053267455,
+      "absolute_error": 0.0011486237955331546,
+      "tolerance": 0.001
+    },
+    {
+      "context": 27,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "D",
+        "C"
+      ],
+      "field": "priority",
+      "native": -7.1907385996510005,
+      "independent": -7.190769987744925,
+      "absolute_error": 3.138809392488895e-05,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 27,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "D",
+        "B"
+      ],
+      "field": "priority",
+      "native": -7.1907385996510005,
+      "independent": -7.190769987744925,
+      "absolute_error": 3.138809392488895e-05,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 27,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "D",
+        "A"
+      ],
+      "field": "priority",
+      "native": -5.657371930809792,
+      "independent": -5.657373108123453,
+      "absolute_error": 1.177313660782886e-06,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 27,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "C",
+        "B"
+      ],
+      "field": "priority",
+      "native": -5.657371930809792,
+      "independent": -5.657373108123453,
+      "absolute_error": 1.177313660782886e-06,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 27,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "C",
+        "A"
+      ],
+      "field": "priority",
+      "native": -7.1907385996510005,
+      "independent": -7.190769987744925,
+      "absolute_error": 3.138809392488895e-05,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 27,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "B",
+        "A"
+      ],
+      "field": "priority",
+      "native": -7.1907385996510005,
+      "independent": -7.190769987744925,
+      "absolute_error": 3.138809392488895e-05,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 27,
+      "dtype": "float64",
+      "stage": 2,
+      "pair": [
+        "C",
+        "B"
+      ],
+      "field": "priority",
+      "native": -5.657371930809792,
+      "independent": -5.657373108123453,
+      "absolute_error": 1.177313660782886e-06,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 27,
+      "dtype": "float64",
+      "stage": 2,
+      "pair": [
+        "C",
+        "A"
+      ],
+      "field": "priority",
+      "native": -7.1907385996510005,
+      "independent": -7.190769987744925,
+      "absolute_error": 3.138809392488895e-05,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 27,
+      "dtype": "float64",
+      "stage": 2,
+      "pair": [
+        "B",
+        "A"
+      ],
+      "field": "priority",
+      "native": -7.1907385996510005,
+      "independent": -7.190769987744925,
+      "absolute_error": 3.138809392488895e-05,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 28,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "A",
+        "C"
+      ],
+      "field": "priority",
+      "native": -7.1907385996510005,
+      "independent": -7.190769987744925,
+      "absolute_error": 3.138809392488895e-05,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 28,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "A",
+        "B"
+      ],
+      "field": "priority",
+      "native": -7.1907385996510005,
+      "independent": -7.190769987744925,
+      "absolute_error": 3.138809392488895e-05,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 28,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "A",
+        "D"
+      ],
+      "field": "priority",
+      "native": -5.657371930809792,
+      "independent": -5.657373108123453,
+      "absolute_error": 1.177313660782886e-06,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 28,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "C",
+        "B"
+      ],
+      "field": "priority",
+      "native": -5.657371930809792,
+      "independent": -5.657373108123453,
+      "absolute_error": 1.177313660782886e-06,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 28,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "C",
+        "D"
+      ],
+      "field": "priority",
+      "native": -7.1907385996510005,
+      "independent": -7.190769987744925,
+      "absolute_error": 3.138809392488895e-05,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 28,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "B",
+        "D"
+      ],
+      "field": "priority",
+      "native": -7.1907385996510005,
+      "independent": -7.190769987744925,
+      "absolute_error": 3.138809392488895e-05,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 28,
+      "dtype": "float64",
+      "stage": 2,
+      "pair": [
+        "B",
+        "D"
+      ],
+      "field": "priority",
+      "native": -7.1907385996510005,
+      "independent": -7.190769987744925,
+      "absolute_error": 3.138809392488895e-05,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 29,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "A",
+        "B"
+      ],
+      "field": "priority",
+      "native": -1.3639938503320095,
+      "independent": -1.3639936765170644,
+      "absolute_error": 1.7381494510360085e-07,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 29,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "A",
+        "C"
+      ],
+      "field": "priority",
+      "native": -1.3639938503320095,
+      "independent": -1.3639936765170644,
+      "absolute_error": 1.7381494510360085e-07,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 29,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "A",
+        "D"
+      ],
+      "field": "priority",
+      "native": 0.4414517766491668,
+      "independent": 0.4414519172305036,
+      "absolute_error": 1.4058133679384355e-07,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 29,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "B",
+        "C"
+      ],
+      "field": "priority",
+      "native": 0.4414517766491668,
+      "independent": 0.4414519172305036,
+      "absolute_error": 1.4058133679384355e-07,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 29,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "B",
+        "D"
+      ],
+      "field": "priority",
+      "native": -1.3639938503320095,
+      "independent": -1.3639936765170668,
+      "absolute_error": 1.738149426611102e-07,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 29,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "C",
+        "D"
+      ],
+      "field": "priority",
+      "native": -1.3639938503320095,
+      "independent": -1.3639936765170668,
+      "absolute_error": 1.738149426611102e-07,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 29,
+      "dtype": "float64",
+      "stage": 2,
+      "pair": [
+        "C",
+        "D"
+      ],
+      "field": "priority",
+      "native": -1.3639938503320095,
+      "independent": -1.3639936765170668,
+      "absolute_error": 1.738149426611102e-07,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 29,
+      "dtype": "float64",
+      "stage": 3,
+      "pair": [
+        "C",
+        "D"
+      ],
+      "field": "priority",
+      "native": -1.3639938503320095,
+      "independent": -1.3639936765170668,
+      "absolute_error": 1.738149426611102e-07,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 30,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "B",
+        "C"
+      ],
+      "field": "priority",
+      "native": 0.4414517766491668,
+      "independent": 0.4414519172305036,
+      "absolute_error": 1.4058133679384355e-07,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 30,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "B",
+        "D"
+      ],
+      "field": "priority",
+      "native": -1.3639938503320095,
+      "independent": -1.3639936765170668,
+      "absolute_error": 1.738149426611102e-07,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 30,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "B",
+        "A"
+      ],
+      "field": "priority",
+      "native": -1.3639938503320095,
+      "independent": -1.3639936765170644,
+      "absolute_error": 1.7381494510360085e-07,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 30,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "C",
+        "D"
+      ],
+      "field": "priority",
+      "native": -1.3639938503320095,
+      "independent": -1.3639936765170668,
+      "absolute_error": 1.738149426611102e-07,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 30,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "C",
+        "A"
+      ],
+      "field": "priority",
+      "native": -1.3639938503320095,
+      "independent": -1.3639936765170644,
+      "absolute_error": 1.7381494510360085e-07,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 30,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "D",
+        "A"
+      ],
+      "field": "priority",
+      "native": 0.4414517766491668,
+      "independent": 0.4414519172305036,
+      "absolute_error": 1.4058133679384355e-07,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 30,
+      "dtype": "float64",
+      "stage": 2,
+      "pair": [
+        "C",
+        "A"
+      ],
+      "field": "priority",
+      "native": -1.3639938503320095,
+      "independent": -1.3639936765170644,
+      "absolute_error": 1.7381494510360085e-07,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 31,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "D",
+        "C"
+      ],
+      "field": "priority",
+      "native": -1.3639938503320095,
+      "independent": -1.3639936765170668,
+      "absolute_error": 1.738149426611102e-07,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 31,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "D",
+        "B"
+      ],
+      "field": "priority",
+      "native": -1.3639938503320095,
+      "independent": -1.3639936765170668,
+      "absolute_error": 1.738149426611102e-07,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 31,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "D",
+        "A"
+      ],
+      "field": "priority",
+      "native": 0.4414517766491668,
+      "independent": 0.4414519172305036,
+      "absolute_error": 1.4058133679384355e-07,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 31,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "C",
+        "B"
+      ],
+      "field": "priority",
+      "native": 0.4414517766491668,
+      "independent": 0.4414519172305036,
+      "absolute_error": 1.4058133679384355e-07,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 31,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "C",
+        "A"
+      ],
+      "field": "priority",
+      "native": -1.3639938503320095,
+      "independent": -1.3639936765170644,
+      "absolute_error": 1.7381494510360085e-07,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 31,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "B",
+        "A"
+      ],
+      "field": "priority",
+      "native": -1.3639938503320095,
+      "independent": -1.3639936765170644,
+      "absolute_error": 1.7381494510360085e-07,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 31,
+      "dtype": "float64",
+      "stage": 2,
+      "pair": [
+        "C",
+        "B"
+      ],
+      "field": "priority",
+      "native": 0.4414517766491668,
+      "independent": 0.4414519172305036,
+      "absolute_error": 1.4058133679384355e-07,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 31,
+      "dtype": "float64",
+      "stage": 2,
+      "pair": [
+        "C",
+        "A"
+      ],
+      "field": "priority",
+      "native": -1.3639938503320095,
+      "independent": -1.3639936765170644,
+      "absolute_error": 1.7381494510360085e-07,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 31,
+      "dtype": "float64",
+      "stage": 2,
+      "pair": [
+        "B",
+        "A"
+      ],
+      "field": "priority",
+      "native": -1.3639938503320095,
+      "independent": -1.3639936765170644,
+      "absolute_error": 1.7381494510360085e-07,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 32,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "A",
+        "C"
+      ],
+      "field": "priority",
+      "native": -1.3639938503320095,
+      "independent": -1.3639936765170644,
+      "absolute_error": 1.7381494510360085e-07,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 32,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "A",
+        "B"
+      ],
+      "field": "priority",
+      "native": -1.3639938503320095,
+      "independent": -1.3639936765170644,
+      "absolute_error": 1.7381494510360085e-07,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 32,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "A",
+        "D"
+      ],
+      "field": "priority",
+      "native": 0.4414517766491668,
+      "independent": 0.4414519172305036,
+      "absolute_error": 1.4058133679384355e-07,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 32,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "C",
+        "B"
+      ],
+      "field": "priority",
+      "native": 0.4414517766491668,
+      "independent": 0.4414519172305036,
+      "absolute_error": 1.4058133679384355e-07,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 32,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "C",
+        "D"
+      ],
+      "field": "priority",
+      "native": -1.3639938503320095,
+      "independent": -1.3639936765170668,
+      "absolute_error": 1.738149426611102e-07,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 32,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "B",
+        "D"
+      ],
+      "field": "priority",
+      "native": -1.3639938503320095,
+      "independent": -1.3639936765170668,
+      "absolute_error": 1.738149426611102e-07,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 32,
+      "dtype": "float64",
+      "stage": 2,
+      "pair": [
+        "B",
+        "D"
+      ],
+      "field": "priority",
+      "native": -1.3639938503320095,
+      "independent": -1.3639936765170668,
+      "absolute_error": 1.738149426611102e-07,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 33,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "A",
+        "B"
+      ],
+      "field": "priority",
+      "native": 2.4099883336020707,
+      "independent": 2.4099812041245046,
+      "absolute_error": 7.12947756609239e-06,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 33,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "A",
+        "C"
+      ],
+      "field": "priority",
+      "native": 2.4099883336020707,
+      "independent": 2.4099812041245046,
+      "absolute_error": 7.12947756609239e-06,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 33,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "B",
+        "D"
+      ],
+      "field": "priority",
+      "native": 2.4099883336020707,
+      "independent": 2.4099812041245046,
+      "absolute_error": 7.12947756609239e-06,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 33,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "C",
+        "D"
+      ],
+      "field": "priority",
+      "native": 2.4099883336020707,
+      "independent": 2.4099812041245046,
+      "absolute_error": 7.12947756609239e-06,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 33,
+      "dtype": "float64",
+      "stage": 2,
+      "pair": [
+        "C",
+        "D"
+      ],
+      "field": "priority",
+      "native": 2.4099883336020707,
+      "independent": 2.4099812041245046,
+      "absolute_error": 7.12947756609239e-06,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 33,
+      "dtype": "float64",
+      "stage": 3,
+      "pair": [
+        "C",
+        "D"
+      ],
+      "field": "priority",
+      "native": 2.4099883336020707,
+      "independent": 2.4099812041245046,
+      "absolute_error": 7.12947756609239e-06,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 34,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "B",
+        "D"
+      ],
+      "field": "priority",
+      "native": 2.4099883336020707,
+      "independent": 2.4099812041245046,
+      "absolute_error": 7.12947756609239e-06,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 34,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "B",
+        "A"
+      ],
+      "field": "priority",
+      "native": 2.4099883336020707,
+      "independent": 2.4099812041245046,
+      "absolute_error": 7.12947756609239e-06,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 34,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "C",
+        "D"
+      ],
+      "field": "priority",
+      "native": 2.4099883336020707,
+      "independent": 2.4099812041245046,
+      "absolute_error": 7.12947756609239e-06,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 34,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "C",
+        "A"
+      ],
+      "field": "priority",
+      "native": 2.4099883336020707,
+      "independent": 2.4099812041245046,
+      "absolute_error": 7.12947756609239e-06,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 34,
+      "dtype": "float64",
+      "stage": 2,
+      "pair": [
+        "C",
+        "A"
+      ],
+      "field": "priority",
+      "native": 2.4099883336020707,
+      "independent": 2.4099812041245046,
+      "absolute_error": 7.12947756609239e-06,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 35,
+      "dtype": "float32",
+      "stage": 2,
+      "pair": [
+        "B",
+        "DE"
+      ],
+      "field": "priority",
+      "native": -3.390486717224121,
+      "independent": -3.4030382376534813,
+      "absolute_error": 0.012551520429360252,
+      "tolerance": 0.001
+    },
+    {
+      "context": 35,
+      "dtype": "float32",
+      "stage": 4,
+      "pair": [
+        "C",
+        "ABDE"
+      ],
+      "field": "priority",
+      "native": -3.1028079986572266,
+      "independent": -3.1153634027810124,
+      "absolute_error": 0.012555404123785863,
+      "tolerance": 0.001
+    },
+    {
+      "context": 35,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "D",
+        "C"
+      ],
+      "field": "priority",
+      "native": 2.4099883336020707,
+      "independent": 2.4099812041245046,
+      "absolute_error": 7.12947756609239e-06,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 35,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "D",
+        "B"
+      ],
+      "field": "priority",
+      "native": 2.4099883336020707,
+      "independent": 2.4099812041245046,
+      "absolute_error": 7.12947756609239e-06,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 35,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "C",
+        "A"
+      ],
+      "field": "priority",
+      "native": 2.4099883336020707,
+      "independent": 2.4099812041245046,
+      "absolute_error": 7.12947756609239e-06,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 35,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "B",
+        "A"
+      ],
+      "field": "priority",
+      "native": 2.4099883336020707,
+      "independent": 2.4099812041245046,
+      "absolute_error": 7.12947756609239e-06,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 35,
+      "dtype": "float64",
+      "stage": 2,
+      "pair": [
+        "C",
+        "A"
+      ],
+      "field": "priority",
+      "native": 2.4099883336020707,
+      "independent": 2.4099812041245046,
+      "absolute_error": 7.12947756609239e-06,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 35,
+      "dtype": "float64",
+      "stage": 2,
+      "pair": [
+        "B",
+        "A"
+      ],
+      "field": "priority",
+      "native": 2.4099883336020707,
+      "independent": 2.4099812041245046,
+      "absolute_error": 7.12947756609239e-06,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 36,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "A",
+        "C"
+      ],
+      "field": "priority",
+      "native": 2.4099883336020707,
+      "independent": 2.4099812041245046,
+      "absolute_error": 7.12947756609239e-06,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 36,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "A",
+        "B"
+      ],
+      "field": "priority",
+      "native": 2.4099883336020707,
+      "independent": 2.4099812041245046,
+      "absolute_error": 7.12947756609239e-06,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 36,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "C",
+        "D"
+      ],
+      "field": "priority",
+      "native": 2.4099883336020707,
+      "independent": 2.4099812041245046,
+      "absolute_error": 7.12947756609239e-06,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 36,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "B",
+        "D"
+      ],
+      "field": "priority",
+      "native": 2.4099883336020707,
+      "independent": 2.4099812041245046,
+      "absolute_error": 7.12947756609239e-06,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 36,
+      "dtype": "float64",
+      "stage": 2,
+      "pair": [
+        "B",
+        "D"
+      ],
+      "field": "priority",
+      "native": 2.4099883336020707,
+      "independent": 2.4099812041245046,
+      "absolute_error": 7.12947756609239e-06,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 37,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "A",
+        "B"
+      ],
+      "field": "priority",
+      "native": -7.148424878773927,
+      "independent": -7.148423594421498,
+      "absolute_error": 1.284352428854163e-06,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 37,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "A",
+        "C"
+      ],
+      "field": "priority",
+      "native": -5.79455022613252,
+      "independent": -5.794550052546111,
+      "absolute_error": 1.7358640924669544e-07,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 37,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "B",
+        "C"
+      ],
+      "field": "priority",
+      "native": -7.148424878773927,
+      "independent": -7.148423594421498,
+      "absolute_error": 1.284352428854163e-06,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 37,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "B",
+        "D"
+      ],
+      "field": "priority",
+      "native": -5.79455022613252,
+      "independent": -5.794550052546111,
+      "absolute_error": 1.7358640924669544e-07,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 37,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "C",
+        "D"
+      ],
+      "field": "priority",
+      "native": -7.148424878773927,
+      "independent": -7.148423594421498,
+      "absolute_error": 1.284352428854163e-06,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 37,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "C",
+        "E"
+      ],
+      "field": "priority",
+      "native": -5.79455022613252,
+      "independent": -5.794550052546111,
+      "absolute_error": 1.7358640924669544e-07,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 37,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "D",
+        "E"
+      ],
+      "field": "priority",
+      "native": -7.148424878773927,
+      "independent": -7.148423594421498,
+      "absolute_error": 1.284352428854163e-06,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 37,
+      "dtype": "float64",
+      "stage": 2,
+      "pair": [
+        "C",
+        "D"
+      ],
+      "field": "priority",
+      "native": -7.148424878773927,
+      "independent": -7.148423594421498,
+      "absolute_error": 1.284352428854163e-06,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 37,
+      "dtype": "float64",
+      "stage": 2,
+      "pair": [
+        "C",
+        "E"
+      ],
+      "field": "priority",
+      "native": -5.79455022613252,
+      "independent": -5.794550052546111,
+      "absolute_error": 1.7358640924669544e-07,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 37,
+      "dtype": "float64",
+      "stage": 2,
+      "pair": [
+        "D",
+        "E"
+      ],
+      "field": "priority",
+      "native": -7.148424878773927,
+      "independent": -7.148423594421498,
+      "absolute_error": 1.284352428854163e-06,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 38,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "B",
+        "C"
+      ],
+      "field": "priority",
+      "native": -7.148424878773927,
+      "independent": -7.148423594421498,
+      "absolute_error": 1.284352428854163e-06,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 38,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "B",
+        "D"
+      ],
+      "field": "priority",
+      "native": -5.79455022613252,
+      "independent": -5.794550052546111,
+      "absolute_error": 1.7358640924669544e-07,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 38,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "B",
+        "A"
+      ],
+      "field": "priority",
+      "native": -7.148424878773927,
+      "independent": -7.148423594421498,
+      "absolute_error": 1.284352428854163e-06,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 38,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "C",
+        "D"
+      ],
+      "field": "priority",
+      "native": -7.148424878773927,
+      "independent": -7.148423594421498,
+      "absolute_error": 1.284352428854163e-06,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 38,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "C",
+        "E"
+      ],
+      "field": "priority",
+      "native": -5.79455022613252,
+      "independent": -5.794550052546111,
+      "absolute_error": 1.7358640924669544e-07,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 38,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "C",
+        "A"
+      ],
+      "field": "priority",
+      "native": -5.79455022613252,
+      "independent": -5.794550052546111,
+      "absolute_error": 1.7358640924669544e-07,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 38,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "D",
+        "E"
+      ],
+      "field": "priority",
+      "native": -7.148424878773927,
+      "independent": -7.148423594421498,
+      "absolute_error": 1.284352428854163e-06,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 38,
+      "dtype": "float64",
+      "stage": 2,
+      "pair": [
+        "D",
+        "E"
+      ],
+      "field": "priority",
+      "native": -7.148424878773927,
+      "independent": -7.148423594421498,
+      "absolute_error": 1.284352428854163e-06,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 39,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "E",
+        "D"
+      ],
+      "field": "priority",
+      "native": -7.148424878773927,
+      "independent": -7.148423594421498,
+      "absolute_error": 1.284352428854163e-06,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 39,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "E",
+        "C"
+      ],
+      "field": "priority",
+      "native": -5.79455022613252,
+      "independent": -5.794550052546111,
+      "absolute_error": 1.7358640924669544e-07,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 39,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "D",
+        "C"
+      ],
+      "field": "priority",
+      "native": -7.148424878773927,
+      "independent": -7.148423594421498,
+      "absolute_error": 1.284352428854163e-06,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 39,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "D",
+        "B"
+      ],
+      "field": "priority",
+      "native": -5.79455022613252,
+      "independent": -5.794550052546111,
+      "absolute_error": 1.7358640924669544e-07,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 39,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "C",
+        "B"
+      ],
+      "field": "priority",
+      "native": -7.148424878773927,
+      "independent": -7.148423594421498,
+      "absolute_error": 1.284352428854163e-06,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 39,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "C",
+        "A"
+      ],
+      "field": "priority",
+      "native": -5.79455022613252,
+      "independent": -5.794550052546111,
+      "absolute_error": 1.7358640924669544e-07,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 39,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "B",
+        "A"
+      ],
+      "field": "priority",
+      "native": -7.148424878773927,
+      "independent": -7.148423594421498,
+      "absolute_error": 1.284352428854163e-06,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 39,
+      "dtype": "float64",
+      "stage": 2,
+      "pair": [
+        "C",
+        "B"
+      ],
+      "field": "priority",
+      "native": -7.148424878773927,
+      "independent": -7.148423594421498,
+      "absolute_error": 1.284352428854163e-06,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 39,
+      "dtype": "float64",
+      "stage": 2,
+      "pair": [
+        "C",
+        "A"
+      ],
+      "field": "priority",
+      "native": -5.79455022613252,
+      "independent": -5.794550052546111,
+      "absolute_error": 1.7358640924669544e-07,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 39,
+      "dtype": "float64",
+      "stage": 2,
+      "pair": [
+        "B",
+        "A"
+      ],
+      "field": "priority",
+      "native": -7.148424878773927,
+      "independent": -7.148423594421498,
+      "absolute_error": 1.284352428854163e-06,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 40,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "A",
+        "C"
+      ],
+      "field": "priority",
+      "native": -5.79455022613252,
+      "independent": -5.794550052546111,
+      "absolute_error": 1.7358640924669544e-07,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 40,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "A",
+        "B"
+      ],
+      "field": "priority",
+      "native": -7.148424878773927,
+      "independent": -7.148423594421498,
+      "absolute_error": 1.284352428854163e-06,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 40,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "C",
+        "E"
+      ],
+      "field": "priority",
+      "native": -5.79455022613252,
+      "independent": -5.794550052546111,
+      "absolute_error": 1.7358640924669544e-07,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 40,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "C",
+        "B"
+      ],
+      "field": "priority",
+      "native": -7.148424878773927,
+      "independent": -7.148423594421498,
+      "absolute_error": 1.284352428854163e-06,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 40,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "C",
+        "D"
+      ],
+      "field": "priority",
+      "native": -7.148424878773927,
+      "independent": -7.148423594421498,
+      "absolute_error": 1.284352428854163e-06,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 40,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "E",
+        "D"
+      ],
+      "field": "priority",
+      "native": -7.148424878773927,
+      "independent": -7.148423594421498,
+      "absolute_error": 1.284352428854163e-06,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 40,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "B",
+        "D"
+      ],
+      "field": "priority",
+      "native": -5.79455022613252,
+      "independent": -5.794550052546111,
+      "absolute_error": 1.7358640924669544e-07,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 40,
+      "dtype": "float64",
+      "stage": 2,
+      "pair": [
+        "C",
+        "E"
+      ],
+      "field": "priority",
+      "native": -5.79455022613252,
+      "independent": -5.794550052546111,
+      "absolute_error": 1.7358640924669544e-07,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 40,
+      "dtype": "float64",
+      "stage": 2,
+      "pair": [
+        "C",
+        "D"
+      ],
+      "field": "priority",
+      "native": -7.148424878773927,
+      "independent": -7.148423594421498,
+      "absolute_error": 1.284352428854163e-06,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 40,
+      "dtype": "float64",
+      "stage": 2,
+      "pair": [
+        "E",
+        "D"
+      ],
+      "field": "priority",
+      "native": -7.148424878773927,
+      "independent": -7.148423594421498,
+      "absolute_error": 1.284352428854163e-06,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 41,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "A",
+        "C"
+      ],
+      "field": "priority",
+      "native": -0.023263322272051745,
+      "independent": -0.023263806093275274,
+      "absolute_error": 4.838212235291905e-07,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 41,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "B",
+        "D"
+      ],
+      "field": "priority",
+      "native": -0.023263322272051745,
+      "independent": -0.023263806093275274,
+      "absolute_error": 4.838212235291905e-07,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 41,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "C",
+        "E"
+      ],
+      "field": "priority",
+      "native": -0.023263322272051745,
+      "independent": -0.023263806093275274,
+      "absolute_error": 4.838212235291905e-07,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 41,
+      "dtype": "float64",
+      "stage": 2,
+      "pair": [
+        "C",
+        "E"
+      ],
+      "field": "priority",
+      "native": -0.023263322272051745,
+      "independent": -0.023263806093275274,
+      "absolute_error": 4.838212235291905e-07,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 42,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "B",
+        "D"
+      ],
+      "field": "priority",
+      "native": -0.023263322272051745,
+      "independent": -0.023263806093275274,
+      "absolute_error": 4.838212235291905e-07,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 42,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "C",
+        "E"
+      ],
+      "field": "priority",
+      "native": -0.023263322272051745,
+      "independent": -0.023263806093275274,
+      "absolute_error": 4.838212235291905e-07,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 42,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "C",
+        "A"
+      ],
+      "field": "priority",
+      "native": -0.023263322272051745,
+      "independent": -0.023263806093275274,
+      "absolute_error": 4.838212235291905e-07,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 43,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "E",
+        "C"
+      ],
+      "field": "priority",
+      "native": -0.023263322272051745,
+      "independent": -0.023263806093275274,
+      "absolute_error": 4.838212235291905e-07,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 43,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "D",
+        "B"
+      ],
+      "field": "priority",
+      "native": -0.023263322272051745,
+      "independent": -0.023263806093275274,
+      "absolute_error": 4.838212235291905e-07,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 43,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "C",
+        "A"
+      ],
+      "field": "priority",
+      "native": -0.023263322272051745,
+      "independent": -0.023263806093275274,
+      "absolute_error": 4.838212235291905e-07,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 43,
+      "dtype": "float64",
+      "stage": 2,
+      "pair": [
+        "C",
+        "A"
+      ],
+      "field": "priority",
+      "native": -0.023263322272051745,
+      "independent": -0.023263806093275274,
+      "absolute_error": 4.838212235291905e-07,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 44,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "A",
+        "C"
+      ],
+      "field": "priority",
+      "native": -0.023263322272051745,
+      "independent": -0.023263806093275274,
+      "absolute_error": 4.838212235291905e-07,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 44,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "C",
+        "E"
+      ],
+      "field": "priority",
+      "native": -0.023263322272051745,
+      "independent": -0.023263806093275274,
+      "absolute_error": 4.838212235291905e-07,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 44,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "B",
+        "D"
+      ],
+      "field": "priority",
+      "native": -0.023263322272051745,
+      "independent": -0.023263806093275274,
+      "absolute_error": 4.838212235291905e-07,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 44,
+      "dtype": "float64",
+      "stage": 2,
+      "pair": [
+        "C",
+        "E"
+      ],
+      "field": "priority",
+      "native": -0.023263322272051745,
+      "independent": -0.023263806093275274,
+      "absolute_error": 4.838212235291905e-07,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 45,
+      "dtype": "float32",
+      "stage": 1,
+      "pair": [
+        "A",
+        "B"
+      ],
+      "field": "priority",
+      "native": -3.1082510948181152,
+      "independent": -3.115303946015061,
+      "absolute_error": 0.007052851196945653,
+      "tolerance": 0.001
+    },
+    {
+      "context": 45,
+      "dtype": "float32",
+      "stage": 1,
+      "pair": [
+        "B",
+        "C"
+      ],
+      "field": "priority",
+      "native": -3.1082510948181152,
+      "independent": -3.115303946015061,
+      "absolute_error": 0.007052851196945653,
+      "tolerance": 0.001
+    },
+    {
+      "context": 45,
+      "dtype": "float32",
+      "stage": 1,
+      "pair": [
+        "C",
+        "D"
+      ],
+      "field": "priority",
+      "native": -3.1082510948181152,
+      "independent": -3.115303946015061,
+      "absolute_error": 0.007052851196945653,
+      "tolerance": 0.001
+    },
+    {
+      "context": 45,
+      "dtype": "float32",
+      "stage": 1,
+      "pair": [
+        "D",
+        "E"
+      ],
+      "field": "priority",
+      "native": -3.1082510948181152,
+      "independent": -3.115303946015061,
+      "absolute_error": 0.007052851196945653,
+      "tolerance": 0.001
+    },
+    {
+      "context": 45,
+      "dtype": "float32",
+      "stage": 2,
+      "pair": [
+        "C",
+        "D"
+      ],
+      "field": "priority",
+      "native": -3.1082510948181152,
+      "independent": -3.115303946015061,
+      "absolute_error": 0.007052851196945653,
+      "tolerance": 0.001
+    },
+    {
+      "context": 45,
+      "dtype": "float32",
+      "stage": 2,
+      "pair": [
+        "C",
+        "AB"
+      ],
+      "field": "priority",
+      "native": -2.7119369506835938,
+      "independent": -2.7098658939221263,
+      "absolute_error": 0.00207105676146746,
+      "tolerance": 0.001
+    },
+    {
+      "context": 45,
+      "dtype": "float32",
+      "stage": 2,
+      "pair": [
+        "D",
+        "E"
+      ],
+      "field": "priority",
+      "native": -3.1082510948181152,
+      "independent": -3.115303946015061,
+      "absolute_error": 0.007052851196945653,
+      "tolerance": 0.001
+    },
+    {
+      "context": 45,
+      "dtype": "float32",
+      "stage": 3,
+      "pair": [
+        "C",
+        "AB"
+      ],
+      "field": "priority",
+      "native": -2.7119369506835938,
+      "independent": -2.7098658939221263,
+      "absolute_error": 0.00207105676146746,
+      "tolerance": 0.001
+    },
+    {
+      "context": 45,
+      "dtype": "float32",
+      "stage": 3,
+      "pair": [
+        "C",
+        "DE"
+      ],
+      "field": "priority",
+      "native": -2.7119369506835938,
+      "independent": -2.7098658939221263,
+      "absolute_error": 0.00207105676146746,
+      "tolerance": 0.001
+    },
+    {
+      "context": 45,
+      "dtype": "float32",
+      "stage": 4,
+      "pair": [
+        "DE",
+        "ABC"
+      ],
+      "field": "priority",
+      "native": -2.1952476501464844,
+      "independent": -2.199061915443952,
+      "absolute_error": 0.003814265297467756,
+      "tolerance": 0.001
+    },
+    {
+      "context": 45,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "A",
+        "B"
+      ],
+      "field": "priority",
+      "native": -3.1122414684163644,
+      "independent": -3.115303946015061,
+      "absolute_error": 0.003062477598696489,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 45,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "A",
+        "C"
+      ],
+      "field": "priority",
+      "native": 3.103180433924387,
+      "independent": 3.1031718534542465,
+      "absolute_error": 8.580470140628904e-06,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 45,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "B",
+        "C"
+      ],
+      "field": "priority",
+      "native": -3.1122414684163644,
+      "independent": -3.115303946015061,
+      "absolute_error": 0.003062477598696489,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 45,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "B",
+        "D"
+      ],
+      "field": "priority",
+      "native": 3.103180433924387,
+      "independent": 3.1031718534542465,
+      "absolute_error": 8.580470140628904e-06,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 45,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "C",
+        "D"
+      ],
+      "field": "priority",
+      "native": -3.1122414684163644,
+      "independent": -3.115303946015061,
+      "absolute_error": 0.003062477598696489,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 45,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "C",
+        "E"
+      ],
+      "field": "priority",
+      "native": 3.103180433924387,
+      "independent": 3.1031718534542465,
+      "absolute_error": 8.580470140628904e-06,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 45,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "D",
+        "E"
+      ],
+      "field": "priority",
+      "native": -3.1122414684163644,
+      "independent": -3.115303946015061,
+      "absolute_error": 0.003062477598696489,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 45,
+      "dtype": "float64",
+      "stage": 2,
+      "pair": [
+        "C",
+        "D"
+      ],
+      "field": "priority",
+      "native": -3.1122414684163644,
+      "independent": -3.115303946015061,
+      "absolute_error": 0.003062477598696489,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 45,
+      "dtype": "float64",
+      "stage": 2,
+      "pair": [
+        "C",
+        "E"
+      ],
+      "field": "priority",
+      "native": 3.103180433924387,
+      "independent": 3.1031718534542465,
+      "absolute_error": 8.580470140628904e-06,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 45,
+      "dtype": "float64",
+      "stage": 2,
+      "pair": [
+        "D",
+        "E"
+      ],
+      "field": "priority",
+      "native": -3.1122414684163644,
+      "independent": -3.115303946015061,
+      "absolute_error": 0.003062477598696489,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 46,
+      "dtype": "float32",
+      "stage": 1,
+      "pair": [
+        "B",
+        "C"
+      ],
+      "field": "priority",
+      "native": -3.1082510948181152,
+      "independent": -3.115303946015061,
+      "absolute_error": 0.007052851196945653,
+      "tolerance": 0.001
+    },
+    {
+      "context": 46,
+      "dtype": "float32",
+      "stage": 1,
+      "pair": [
+        "B",
+        "A"
+      ],
+      "field": "priority",
+      "native": -3.1082510948181152,
+      "independent": -3.115303946015061,
+      "absolute_error": 0.007052851196945653,
+      "tolerance": 0.001
+    },
+    {
+      "context": 46,
+      "dtype": "float32",
+      "stage": 1,
+      "pair": [
+        "C",
+        "D"
+      ],
+      "field": "priority",
+      "native": -3.1082510948181152,
+      "independent": -3.115303946015061,
+      "absolute_error": 0.007052851196945653,
+      "tolerance": 0.001
+    },
+    {
+      "context": 46,
+      "dtype": "float32",
+      "stage": 1,
+      "pair": [
+        "D",
+        "E"
+      ],
+      "field": "priority",
+      "native": -3.1082510948181152,
+      "independent": -3.115303946015061,
+      "absolute_error": 0.007052851196945653,
+      "tolerance": 0.001
+    },
+    {
+      "context": 46,
+      "dtype": "float32",
+      "stage": 2,
+      "pair": [
+        "D",
+        "E"
+      ],
+      "field": "priority",
+      "native": -3.1082510948181152,
+      "independent": -3.115303946015061,
+      "absolute_error": 0.007052851196945653,
+      "tolerance": 0.001
+    },
+    {
+      "context": 46,
+      "dtype": "float32",
+      "stage": 2,
+      "pair": [
+        "D",
+        "BC"
+      ],
+      "field": "priority",
+      "native": -2.7119369506835938,
+      "independent": -2.7098658939221263,
+      "absolute_error": 0.00207105676146746,
+      "tolerance": 0.001
+    },
+    {
+      "context": 46,
+      "dtype": "float32",
+      "stage": 2,
+      "pair": [
+        "A",
+        "BC"
+      ],
+      "field": "priority",
+      "native": -2.7119369506835938,
+      "independent": -2.7098658939221263,
+      "absolute_error": 0.00207105676146746,
+      "tolerance": 0.001
+    },
+    {
+      "context": 46,
+      "dtype": "float32",
+      "stage": 3,
+      "pair": [
+        "A",
+        "BC"
+      ],
+      "field": "priority",
+      "native": -2.7119369506835938,
+      "independent": -2.7098658939221263,
+      "absolute_error": 0.00207105676146746,
+      "tolerance": 0.001
+    },
+    {
+      "context": 46,
+      "dtype": "float32",
+      "stage": 3,
+      "pair": [
+        "BC",
+        "DE"
+      ],
+      "field": "priority",
+      "native": -2.431635856628418,
+      "independent": -2.422197349754259,
+      "absolute_error": 0.009438506874158925,
+      "tolerance": 0.001
+    },
+    {
+      "context": 46,
+      "dtype": "float32",
+      "stage": 4,
+      "pair": [
+        "DE",
+        "ABC"
+      ],
+      "field": "priority",
+      "native": -2.1952476501464844,
+      "independent": -2.199061915443952,
+      "absolute_error": 0.003814265297467756,
+      "tolerance": 0.001
+    },
+    {
+      "context": 46,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "B",
+        "C"
+      ],
+      "field": "priority",
+      "native": -3.1122414684163644,
+      "independent": -3.115303946015061,
+      "absolute_error": 0.003062477598696489,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 46,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "B",
+        "D"
+      ],
+      "field": "priority",
+      "native": 3.103180433924387,
+      "independent": 3.1031718534542465,
+      "absolute_error": 8.580470140628904e-06,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 46,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "B",
+        "A"
+      ],
+      "field": "priority",
+      "native": -3.1122414684163644,
+      "independent": -3.115303946015061,
+      "absolute_error": 0.003062477598696489,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 46,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "C",
+        "D"
+      ],
+      "field": "priority",
+      "native": -3.1122414684163644,
+      "independent": -3.115303946015061,
+      "absolute_error": 0.003062477598696489,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 46,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "C",
+        "E"
+      ],
+      "field": "priority",
+      "native": 3.103180433924387,
+      "independent": 3.1031718534542465,
+      "absolute_error": 8.580470140628904e-06,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 46,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "C",
+        "A"
+      ],
+      "field": "priority",
+      "native": 3.103180433924387,
+      "independent": 3.1031718534542465,
+      "absolute_error": 8.580470140628904e-06,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 46,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "D",
+        "E"
+      ],
+      "field": "priority",
+      "native": -3.1122414684163644,
+      "independent": -3.115303946015061,
+      "absolute_error": 0.003062477598696489,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 46,
+      "dtype": "float64",
+      "stage": 2,
+      "pair": [
+        "D",
+        "E"
+      ],
+      "field": "priority",
+      "native": -3.1122414684163644,
+      "independent": -3.115303946015061,
+      "absolute_error": 0.003062477598696489,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 47,
+      "dtype": "float32",
+      "stage": 1,
+      "pair": [
+        "E",
+        "D"
+      ],
+      "field": "priority",
+      "native": -3.1082510948181152,
+      "independent": -3.115303946015061,
+      "absolute_error": 0.007052851196945653,
+      "tolerance": 0.001
+    },
+    {
+      "context": 47,
+      "dtype": "float32",
+      "stage": 1,
+      "pair": [
+        "D",
+        "C"
+      ],
+      "field": "priority",
+      "native": -3.1082510948181152,
+      "independent": -3.115303946015061,
+      "absolute_error": 0.007052851196945653,
+      "tolerance": 0.001
+    },
+    {
+      "context": 47,
+      "dtype": "float32",
+      "stage": 1,
+      "pair": [
+        "C",
+        "B"
+      ],
+      "field": "priority",
+      "native": -3.1082510948181152,
+      "independent": -3.115303946015061,
+      "absolute_error": 0.007052851196945653,
+      "tolerance": 0.001
+    },
+    {
+      "context": 47,
+      "dtype": "float32",
+      "stage": 1,
+      "pair": [
+        "B",
+        "A"
+      ],
+      "field": "priority",
+      "native": -3.1082510948181152,
+      "independent": -3.115303946015061,
+      "absolute_error": 0.007052851196945653,
+      "tolerance": 0.001
+    },
+    {
+      "context": 47,
+      "dtype": "float32",
+      "stage": 2,
+      "pair": [
+        "C",
+        "B"
+      ],
+      "field": "priority",
+      "native": -3.1082510948181152,
+      "independent": -3.115303946015061,
+      "absolute_error": 0.007052851196945653,
+      "tolerance": 0.001
+    },
+    {
+      "context": 47,
+      "dtype": "float32",
+      "stage": 2,
+      "pair": [
+        "C",
+        "DE"
+      ],
+      "field": "priority",
+      "native": -2.7119369506835938,
+      "independent": -2.7098658939221263,
+      "absolute_error": 0.00207105676146746,
+      "tolerance": 0.001
+    },
+    {
+      "context": 47,
+      "dtype": "float32",
+      "stage": 2,
+      "pair": [
+        "B",
+        "A"
+      ],
+      "field": "priority",
+      "native": -3.1082510948181152,
+      "independent": -3.115303946015061,
+      "absolute_error": 0.007052851196945653,
+      "tolerance": 0.001
+    },
+    {
+      "context": 47,
+      "dtype": "float32",
+      "stage": 3,
+      "pair": [
+        "C",
+        "DE"
+      ],
+      "field": "priority",
+      "native": -2.7119369506835938,
+      "independent": -2.7098658939221263,
+      "absolute_error": 0.00207105676146746,
+      "tolerance": 0.001
+    },
+    {
+      "context": 47,
+      "dtype": "float32",
+      "stage": 3,
+      "pair": [
+        "C",
+        "AB"
+      ],
+      "field": "priority",
+      "native": -2.7119369506835938,
+      "independent": -2.7098658939221263,
+      "absolute_error": 0.00207105676146746,
+      "tolerance": 0.001
+    },
+    {
+      "context": 47,
+      "dtype": "float32",
+      "stage": 4,
+      "pair": [
+        "AB",
+        "CDE"
+      ],
+      "field": "priority",
+      "native": -2.1952476501464844,
+      "independent": -2.199061915443952,
+      "absolute_error": 0.003814265297467756,
+      "tolerance": 0.001
+    },
+    {
+      "context": 47,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "E",
+        "D"
+      ],
+      "field": "priority",
+      "native": -3.1122414684163644,
+      "independent": -3.115303946015061,
+      "absolute_error": 0.003062477598696489,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 47,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "E",
+        "C"
+      ],
+      "field": "priority",
+      "native": 3.103180433924387,
+      "independent": 3.1031718534542465,
+      "absolute_error": 8.580470140628904e-06,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 47,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "D",
+        "C"
+      ],
+      "field": "priority",
+      "native": -3.1122414684163644,
+      "independent": -3.115303946015061,
+      "absolute_error": 0.003062477598696489,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 47,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "D",
+        "B"
+      ],
+      "field": "priority",
+      "native": 3.103180433924387,
+      "independent": 3.1031718534542465,
+      "absolute_error": 8.580470140628904e-06,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 47,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "C",
+        "B"
+      ],
+      "field": "priority",
+      "native": -3.1122414684163644,
+      "independent": -3.115303946015061,
+      "absolute_error": 0.003062477598696489,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 47,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "C",
+        "A"
+      ],
+      "field": "priority",
+      "native": 3.103180433924387,
+      "independent": 3.1031718534542465,
+      "absolute_error": 8.580470140628904e-06,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 47,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "B",
+        "A"
+      ],
+      "field": "priority",
+      "native": -3.1122414684163644,
+      "independent": -3.115303946015061,
+      "absolute_error": 0.003062477598696489,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 47,
+      "dtype": "float64",
+      "stage": 2,
+      "pair": [
+        "C",
+        "B"
+      ],
+      "field": "priority",
+      "native": -3.1122414684163644,
+      "independent": -3.115303946015061,
+      "absolute_error": 0.003062477598696489,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 47,
+      "dtype": "float64",
+      "stage": 2,
+      "pair": [
+        "C",
+        "A"
+      ],
+      "field": "priority",
+      "native": 3.103180433924387,
+      "independent": 3.1031718534542465,
+      "absolute_error": 8.580470140628904e-06,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 47,
+      "dtype": "float64",
+      "stage": 2,
+      "pair": [
+        "B",
+        "A"
+      ],
+      "field": "priority",
+      "native": -3.1122414684163644,
+      "independent": -3.115303946015061,
+      "absolute_error": 0.003062477598696489,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 48,
+      "dtype": "float32",
+      "stage": 1,
+      "pair": [
+        "A",
+        "B"
+      ],
+      "field": "priority",
+      "native": -3.1082510948181152,
+      "independent": -3.115303946015061,
+      "absolute_error": 0.007052851196945653,
+      "tolerance": 0.001
+    },
+    {
+      "context": 48,
+      "dtype": "float32",
+      "stage": 1,
+      "pair": [
+        "C",
+        "B"
+      ],
+      "field": "priority",
+      "native": -3.1082510948181152,
+      "independent": -3.115303946015061,
+      "absolute_error": 0.007052851196945653,
+      "tolerance": 0.001
+    },
+    {
+      "context": 48,
+      "dtype": "float32",
+      "stage": 1,
+      "pair": [
+        "C",
+        "D"
+      ],
+      "field": "priority",
+      "native": -3.1082510948181152,
+      "independent": -3.115303946015061,
+      "absolute_error": 0.007052851196945653,
+      "tolerance": 0.001
+    },
+    {
+      "context": 48,
+      "dtype": "float32",
+      "stage": 1,
+      "pair": [
+        "E",
+        "D"
+      ],
+      "field": "priority",
+      "native": -3.1082510948181152,
+      "independent": -3.115303946015061,
+      "absolute_error": 0.007052851196945653,
+      "tolerance": 0.001
+    },
+    {
+      "context": 48,
+      "dtype": "float32",
+      "stage": 2,
+      "pair": [
+        "C",
+        "D"
+      ],
+      "field": "priority",
+      "native": -3.1082510948181152,
+      "independent": -3.115303946015061,
+      "absolute_error": 0.007052851196945653,
+      "tolerance": 0.001
+    },
+    {
+      "context": 48,
+      "dtype": "float32",
+      "stage": 2,
+      "pair": [
+        "C",
+        "AB"
+      ],
+      "field": "priority",
+      "native": -2.7119369506835938,
+      "independent": -2.7098658939221263,
+      "absolute_error": 0.00207105676146746,
+      "tolerance": 0.001
+    },
+    {
+      "context": 48,
+      "dtype": "float32",
+      "stage": 2,
+      "pair": [
+        "E",
+        "D"
+      ],
+      "field": "priority",
+      "native": -3.1082510948181152,
+      "independent": -3.115303946015061,
+      "absolute_error": 0.007052851196945653,
+      "tolerance": 0.001
+    },
+    {
+      "context": 48,
+      "dtype": "float32",
+      "stage": 3,
+      "pair": [
+        "E",
+        "CD"
+      ],
+      "field": "priority",
+      "native": -2.7119369506835938,
+      "independent": -2.7098658939221263,
+      "absolute_error": 0.00207105676146746,
+      "tolerance": 0.001
+    },
+    {
+      "context": 48,
+      "dtype": "float32",
+      "stage": 3,
+      "pair": [
+        "AB",
+        "CD"
+      ],
+      "field": "priority",
+      "native": -2.431635856628418,
+      "independent": -2.422197349754259,
+      "absolute_error": 0.009438506874158925,
+      "tolerance": 0.001
+    },
+    {
+      "context": 48,
+      "dtype": "float32",
+      "stage": 4,
+      "pair": [
+        "E",
+        "ABCD"
+      ],
+      "field": "priority",
+      "native": -2.1952476501464844,
+      "independent": -2.199061915443952,
+      "absolute_error": 0.003814265297467756,
+      "tolerance": 0.001
+    },
+    {
+      "context": 48,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "A",
+        "C"
+      ],
+      "field": "priority",
+      "native": 3.103180433924387,
+      "independent": 3.1031718534542465,
+      "absolute_error": 8.580470140628904e-06,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 48,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "A",
+        "B"
+      ],
+      "field": "priority",
+      "native": -3.1122414684163644,
+      "independent": -3.115303946015061,
+      "absolute_error": 0.003062477598696489,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 48,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "C",
+        "E"
+      ],
+      "field": "priority",
+      "native": 3.103180433924387,
+      "independent": 3.1031718534542465,
+      "absolute_error": 8.580470140628904e-06,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 48,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "C",
+        "B"
+      ],
+      "field": "priority",
+      "native": -3.1122414684163644,
+      "independent": -3.115303946015061,
+      "absolute_error": 0.003062477598696489,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 48,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "C",
+        "D"
+      ],
+      "field": "priority",
+      "native": -3.1122414684163644,
+      "independent": -3.115303946015061,
+      "absolute_error": 0.003062477598696489,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 48,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "E",
+        "D"
+      ],
+      "field": "priority",
+      "native": -3.1122414684163644,
+      "independent": -3.115303946015061,
+      "absolute_error": 0.003062477598696489,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 48,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "B",
+        "D"
+      ],
+      "field": "priority",
+      "native": 3.103180433924387,
+      "independent": 3.1031718534542465,
+      "absolute_error": 8.580470140628904e-06,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 48,
+      "dtype": "float64",
+      "stage": 2,
+      "pair": [
+        "C",
+        "E"
+      ],
+      "field": "priority",
+      "native": 3.103180433924387,
+      "independent": 3.1031718534542465,
+      "absolute_error": 8.580470140628904e-06,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 48,
+      "dtype": "float64",
+      "stage": 2,
+      "pair": [
+        "C",
+        "D"
+      ],
+      "field": "priority",
+      "native": -3.1122414684163644,
+      "independent": -3.115303946015061,
+      "absolute_error": 0.003062477598696489,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 48,
+      "dtype": "float64",
+      "stage": 2,
+      "pair": [
+        "E",
+        "D"
+      ],
+      "field": "priority",
+      "native": -3.1122414684163644,
+      "independent": -3.115303946015061,
+      "absolute_error": 0.003062477598696489,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 49,
+      "dtype": "float32",
+      "stage": 2,
+      "pair": [
+        "E",
+        "AC"
+      ],
+      "field": "priority",
+      "native": -16.752601623535156,
+      "independent": -36.72870582638816,
+      "absolute_error": 19.976104202853,
+      "tolerance": 0.001
+    },
+    {
+      "context": 49,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "A",
+        "C"
+      ],
+      "field": "priority",
+      "native": -2.7764724597078185,
+      "independent": -2.776472256632676,
+      "absolute_error": 2.0307514247974723e-07,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 49,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "B",
+        "D"
+      ],
+      "field": "priority",
+      "native": -2.7764724597078185,
+      "independent": -2.776472256632676,
+      "absolute_error": 2.0307514247974723e-07,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 49,
+      "dtype": "float64",
+      "stage": 2,
+      "pair": [
+        "B",
+        "D"
+      ],
+      "field": "priority",
+      "native": -2.7764724597078185,
+      "independent": -2.776472256632676,
+      "absolute_error": 2.0307514247974723e-07,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 50,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "B",
+        "D"
+      ],
+      "field": "priority",
+      "native": -2.7764724597078185,
+      "independent": -2.776472256632676,
+      "absolute_error": 2.0307514247974723e-07,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 50,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "C",
+        "A"
+      ],
+      "field": "priority",
+      "native": -2.7764724597078185,
+      "independent": -2.776472256632676,
+      "absolute_error": 2.0307514247974723e-07,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 51,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "D",
+        "B"
+      ],
+      "field": "priority",
+      "native": -2.7764724597078185,
+      "independent": -2.776472256632676,
+      "absolute_error": 2.0307514247974723e-07,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 51,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "C",
+        "A"
+      ],
+      "field": "priority",
+      "native": -2.7764724597078185,
+      "independent": -2.776472256632676,
+      "absolute_error": 2.0307514247974723e-07,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 51,
+      "dtype": "float64",
+      "stage": 2,
+      "pair": [
+        "C",
+        "A"
+      ],
+      "field": "priority",
+      "native": -2.7764724597078185,
+      "independent": -2.776472256632676,
+      "absolute_error": 2.0307514247974723e-07,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 52,
+      "dtype": "float32",
+      "stage": 2,
+      "pair": [
+        "E",
+        "CD"
+      ],
+      "field": "priority",
+      "native": -16.752601623535156,
+      "independent": -36.72870582638816,
+      "absolute_error": 19.976104202853,
+      "tolerance": 0.001
+    },
+    {
+      "context": 52,
+      "dtype": "float32",
+      "stage": 3,
+      "pair": [
+        "E",
+        "BCD"
+      ],
+      "field": "priority",
+      "native": -16.752601623535156,
+      "independent": -36.72870582638816,
+      "absolute_error": 19.976104202853,
+      "tolerance": 0.001
+    },
+    {
+      "context": 52,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "A",
+        "C"
+      ],
+      "field": "priority",
+      "native": -2.7764724597078185,
+      "independent": -2.776472256632676,
+      "absolute_error": 2.0307514247974723e-07,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 52,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "B",
+        "D"
+      ],
+      "field": "priority",
+      "native": -2.7764724597078185,
+      "independent": -2.776472256632676,
+      "absolute_error": 2.0307514247974723e-07,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 53,
+      "dtype": "float32",
+      "stage": 2,
+      "pair": [
+        "B",
+        "AC"
+      ],
+      "field": "priority",
+      "native": -4.533317565917969,
+      "independent": -4.5320388230344,
+      "absolute_error": 0.0012787428835689951,
+      "tolerance": 0.001
+    },
+    {
+      "context": 53,
+      "dtype": "float32",
+      "stage": 2,
+      "pair": [
+        "D",
+        "AC"
+      ],
+      "field": "priority",
+      "native": -4.679995059967041,
+      "independent": -4.681279734511779,
+      "absolute_error": 0.0012846745447383512,
+      "tolerance": 0.001
+    },
+    {
+      "context": 53,
+      "dtype": "float32",
+      "stage": 3,
+      "pair": [
+        "D",
+        "AC"
+      ],
+      "field": "priority",
+      "native": -4.679995059967041,
+      "independent": -4.681279734511779,
+      "absolute_error": 0.0012846745447383512,
+      "tolerance": 0.001
+    },
+    {
+      "context": 53,
+      "dtype": "float32",
+      "stage": 3,
+      "pair": [
+        "AC",
+        "BE"
+      ],
+      "field": "priority",
+      "native": -5.886026382446289,
+      "independent": -5.88441507286211,
+      "absolute_error": 0.0016113095841792102,
+      "tolerance": 0.001
+    },
+    {
+      "context": 53,
+      "dtype": "float32",
+      "stage": 4,
+      "pair": [
+        "D",
+        "ABCE"
+      ],
+      "field": "priority",
+      "native": -4.679995059967041,
+      "independent": -4.681279734511779,
+      "absolute_error": 0.0012846745447383512,
+      "tolerance": 0.001
+    },
+    {
+      "context": 53,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "A",
+        "C"
+      ],
+      "field": "priority",
+      "native": 3.800461510261732,
+      "independent": 3.8004618178030776,
+      "absolute_error": 3.075413457231946e-07,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 53,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "B",
+        "D"
+      ],
+      "field": "priority",
+      "native": 3.800461510261732,
+      "independent": 3.8004618178030776,
+      "absolute_error": 3.075413457231946e-07,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 53,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "C",
+        "D"
+      ],
+      "field": "priority",
+      "native": 3.800352854912308,
+      "independent": 3.8003527344309056,
+      "absolute_error": 1.2048140218823278e-07,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 53,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "C",
+        "E"
+      ],
+      "field": "priority",
+      "native": 2.3768911303927798,
+      "independent": 2.3768913793368016,
+      "absolute_error": 2.489440218411687e-07,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 53,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "D",
+        "E"
+      ],
+      "field": "priority",
+      "native": 2.3768911303927798,
+      "independent": 2.3768913793368016,
+      "absolute_error": 2.489440218411687e-07,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 53,
+      "dtype": "float64",
+      "stage": 2,
+      "pair": [
+        "B",
+        "D"
+      ],
+      "field": "priority",
+      "native": 3.800461510261732,
+      "independent": 3.8004618178030776,
+      "absolute_error": 3.075413457231946e-07,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 53,
+      "dtype": "float64",
+      "stage": 2,
+      "pair": [
+        "D",
+        "E"
+      ],
+      "field": "priority",
+      "native": 2.3768911303927798,
+      "independent": 2.3768913793368016,
+      "absolute_error": 2.489440218411687e-07,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 54,
+      "dtype": "float32",
+      "stage": 4,
+      "pair": [
+        "A",
+        "BCDE"
+      ],
+      "field": "priority",
+      "native": -4.533317565917969,
+      "independent": -4.5320388230344,
+      "absolute_error": 0.0012787428835689951,
+      "tolerance": 0.001
+    },
+    {
+      "context": 54,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "B",
+        "D"
+      ],
+      "field": "priority",
+      "native": 3.800461510261732,
+      "independent": 3.8004618178030776,
+      "absolute_error": 3.075413457231946e-07,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 54,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "C",
+        "D"
+      ],
+      "field": "priority",
+      "native": 3.800352854912308,
+      "independent": 3.8003527344309056,
+      "absolute_error": 1.2048140218823278e-07,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 54,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "C",
+        "E"
+      ],
+      "field": "priority",
+      "native": 2.3768911303927798,
+      "independent": 2.3768913793368016,
+      "absolute_error": 2.489440218411687e-07,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 54,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "C",
+        "A"
+      ],
+      "field": "priority",
+      "native": 3.800461510261732,
+      "independent": 3.8004618178030776,
+      "absolute_error": 3.075413457231946e-07,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 54,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "D",
+        "E"
+      ],
+      "field": "priority",
+      "native": 2.3768911303927798,
+      "independent": 2.3768913793368016,
+      "absolute_error": 2.489440218411687e-07,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 54,
+      "dtype": "float64",
+      "stage": 2,
+      "pair": [
+        "D",
+        "E"
+      ],
+      "field": "priority",
+      "native": 2.3768911303927798,
+      "independent": 2.3768913793368016,
+      "absolute_error": 2.489440218411687e-07,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 55,
+      "dtype": "float32",
+      "stage": 3,
+      "pair": [
+        "B",
+        "CDE"
+      ],
+      "field": "priority",
+      "native": -4.533317565917969,
+      "independent": -4.5320388230344,
+      "absolute_error": 0.0012787428835689951,
+      "tolerance": 0.001
+    },
+    {
+      "context": 55,
+      "dtype": "float32",
+      "stage": 3,
+      "pair": [
+        "A",
+        "CDE"
+      ],
+      "field": "priority",
+      "native": -4.533317565917969,
+      "independent": -4.5320388230344,
+      "absolute_error": 0.0012787428835689951,
+      "tolerance": 0.001
+    },
+    {
+      "context": 55,
+      "dtype": "float32",
+      "stage": 4,
+      "pair": [
+        "B",
+        "ACDE"
+      ],
+      "field": "priority",
+      "native": -4.533317565917969,
+      "independent": -4.5320388230344,
+      "absolute_error": 0.0012787428835689951,
+      "tolerance": 0.001
+    },
+    {
+      "context": 55,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "E",
+        "D"
+      ],
+      "field": "priority",
+      "native": 2.3768911303927798,
+      "independent": 2.3768913793368016,
+      "absolute_error": 2.489440218411687e-07,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 55,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "E",
+        "C"
+      ],
+      "field": "priority",
+      "native": 2.3768911303927798,
+      "independent": 2.3768913793368016,
+      "absolute_error": 2.489440218411687e-07,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 55,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "D",
+        "C"
+      ],
+      "field": "priority",
+      "native": 3.800352854912308,
+      "independent": 3.8003527344309056,
+      "absolute_error": 1.2048140218823278e-07,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 55,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "D",
+        "B"
+      ],
+      "field": "priority",
+      "native": 3.800461510261732,
+      "independent": 3.8004618178030776,
+      "absolute_error": 3.075413457231946e-07,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 55,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "C",
+        "A"
+      ],
+      "field": "priority",
+      "native": 3.800461510261732,
+      "independent": 3.8004618178030776,
+      "absolute_error": 3.075413457231946e-07,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 55,
+      "dtype": "float64",
+      "stage": 2,
+      "pair": [
+        "C",
+        "A"
+      ],
+      "field": "priority",
+      "native": 3.800461510261732,
+      "independent": 3.8004618178030776,
+      "absolute_error": 3.075413457231946e-07,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 56,
+      "dtype": "float32",
+      "stage": 2,
+      "pair": [
+        "A",
+        "CD"
+      ],
+      "field": "priority",
+      "native": -4.533317565917969,
+      "independent": -4.5320388230344,
+      "absolute_error": 0.0012787428835689951,
+      "tolerance": 0.001
+    },
+    {
+      "context": 56,
+      "dtype": "float32",
+      "stage": 2,
+      "pair": [
+        "B",
+        "CD"
+      ],
+      "field": "priority",
+      "native": -4.533317565917969,
+      "independent": -4.5320388230344,
+      "absolute_error": 0.0012787428835689951,
+      "tolerance": 0.001
+    },
+    {
+      "context": 56,
+      "dtype": "float32",
+      "stage": 3,
+      "pair": [
+        "A",
+        "BCD"
+      ],
+      "field": "priority",
+      "native": -4.533317565917969,
+      "independent": -4.5320388230344,
+      "absolute_error": 0.0012787428835689951,
+      "tolerance": 0.001
+    },
+    {
+      "context": 56,
+      "dtype": "float32",
+      "stage": 4,
+      "pair": [
+        "A",
+        "BCDE"
+      ],
+      "field": "priority",
+      "native": -4.533317565917969,
+      "independent": -4.5320388230344,
+      "absolute_error": 0.0012787428835689951,
+      "tolerance": 0.001
+    },
+    {
+      "context": 56,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "A",
+        "C"
+      ],
+      "field": "priority",
+      "native": 3.800461510261732,
+      "independent": 3.8004618178030776,
+      "absolute_error": 3.075413457231946e-07,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 56,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "C",
+        "E"
+      ],
+      "field": "priority",
+      "native": 2.3768911303927798,
+      "independent": 2.3768913793368016,
+      "absolute_error": 2.489440218411687e-07,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 56,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "C",
+        "D"
+      ],
+      "field": "priority",
+      "native": 3.800352854912308,
+      "independent": 3.8003527344309056,
+      "absolute_error": 1.2048140218823278e-07,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 56,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "E",
+        "D"
+      ],
+      "field": "priority",
+      "native": 2.3768911303927798,
+      "independent": 2.3768913793368016,
+      "absolute_error": 2.489440218411687e-07,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 56,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "B",
+        "D"
+      ],
+      "field": "priority",
+      "native": 3.800461510261732,
+      "independent": 3.8004618178030776,
+      "absolute_error": 3.075413457231946e-07,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 57,
+      "dtype": "float32",
+      "stage": 2,
+      "pair": [
+        "B",
+        "AC"
+      ],
+      "field": "priority",
+      "native": -1.8562860488891602,
+      "independent": -1.8626097068812086,
+      "absolute_error": 0.0063236579920484814,
+      "tolerance": 0.001
+    },
+    {
+      "context": 57,
+      "dtype": "float32",
+      "stage": 2,
+      "pair": [
+        "D",
+        "AC"
+      ],
+      "field": "priority",
+      "native": -1.8562917709350586,
+      "independent": -1.8626221486724948,
+      "absolute_error": 0.006330377737436166,
+      "tolerance": 0.001
+    },
+    {
+      "context": 57,
+      "dtype": "float32",
+      "stage": 3,
+      "pair": [
+        "D",
+        "AC"
+      ],
+      "field": "priority",
+      "native": -1.8562917709350586,
+      "independent": -1.8626221486724948,
+      "absolute_error": 0.006330377737436166,
+      "tolerance": 0.001
+    },
+    {
+      "context": 57,
+      "dtype": "float32",
+      "stage": 3,
+      "pair": [
+        "AC",
+        "BE"
+      ],
+      "field": "priority",
+      "native": -2.7725744247436523,
+      "independent": -3.115341794824964,
+      "absolute_error": 0.34276737008131164,
+      "tolerance": 0.001
+    },
+    {
+      "context": 57,
+      "dtype": "float32",
+      "stage": 4,
+      "pair": [
+        "D",
+        "ABCE"
+      ],
+      "field": "priority",
+      "native": -1.8562917709350586,
+      "independent": -1.8626221486724948,
+      "absolute_error": 0.006330377737436166,
+      "tolerance": 0.001
+    },
+    {
+      "context": 57,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "A",
+        "B"
+      ],
+      "field": "priority",
+      "native": 9.4370097061703,
+      "independent": 9.437010118209066,
+      "absolute_error": 4.1203876577355913e-07,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 57,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "A",
+        "C"
+      ],
+      "field": "priority",
+      "native": 9.437004363589224,
+      "independent": 9.437003929375699,
+      "absolute_error": 4.342135255797075e-07,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 57,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "B",
+        "D"
+      ],
+      "field": "priority",
+      "native": 9.437004363589224,
+      "independent": 9.437003929375699,
+      "absolute_error": 4.342135255797075e-07,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 57,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "C",
+        "E"
+      ],
+      "field": "priority",
+      "native": 8.030082890389256,
+      "independent": 8.030084091923078,
+      "absolute_error": 1.201533821770795e-06,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 57,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "D",
+        "E"
+      ],
+      "field": "priority",
+      "native": 8.030082890389256,
+      "independent": 8.030084091923078,
+      "absolute_error": 1.201533821770795e-06,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 57,
+      "dtype": "float64",
+      "stage": 2,
+      "pair": [
+        "B",
+        "D"
+      ],
+      "field": "priority",
+      "native": 9.437004363589224,
+      "independent": 9.437003929375699,
+      "absolute_error": 4.342135255797075e-07,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 57,
+      "dtype": "float64",
+      "stage": 2,
+      "pair": [
+        "D",
+        "E"
+      ],
+      "field": "priority",
+      "native": 8.030082890389256,
+      "independent": 8.030084091923078,
+      "absolute_error": 1.201533821770795e-06,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 58,
+      "dtype": "float32",
+      "stage": 4,
+      "pair": [
+        "A",
+        "BCDE"
+      ],
+      "field": "priority",
+      "native": -1.8562860488891602,
+      "independent": -1.8626097068812086,
+      "absolute_error": 0.0063236579920484814,
+      "tolerance": 0.001
+    },
+    {
+      "context": 58,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "B",
+        "D"
+      ],
+      "field": "priority",
+      "native": 9.437004363589224,
+      "independent": 9.437003929375699,
+      "absolute_error": 4.342135255797075e-07,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 58,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "B",
+        "A"
+      ],
+      "field": "priority",
+      "native": 9.4370097061703,
+      "independent": 9.437010118209066,
+      "absolute_error": 4.1203876577355913e-07,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 58,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "C",
+        "E"
+      ],
+      "field": "priority",
+      "native": 8.030082890389256,
+      "independent": 8.030084091923078,
+      "absolute_error": 1.201533821770795e-06,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 58,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "C",
+        "A"
+      ],
+      "field": "priority",
+      "native": 9.437004363589224,
+      "independent": 9.437003929375699,
+      "absolute_error": 4.342135255797075e-07,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 58,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "D",
+        "E"
+      ],
+      "field": "priority",
+      "native": 8.030082890389256,
+      "independent": 8.030084091923078,
+      "absolute_error": 1.201533821770795e-06,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 58,
+      "dtype": "float64",
+      "stage": 2,
+      "pair": [
+        "D",
+        "E"
+      ],
+      "field": "priority",
+      "native": 8.030082890389256,
+      "independent": 8.030084091923078,
+      "absolute_error": 1.201533821770795e-06,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 59,
+      "dtype": "float32",
+      "stage": 3,
+      "pair": [
+        "B",
+        "CDE"
+      ],
+      "field": "priority",
+      "native": -1.8562860488891602,
+      "independent": -1.8626097068812086,
+      "absolute_error": 0.0063236579920484814,
+      "tolerance": 0.001
+    },
+    {
+      "context": 59,
+      "dtype": "float32",
+      "stage": 3,
+      "pair": [
+        "A",
+        "CDE"
+      ],
+      "field": "priority",
+      "native": -1.8562860488891602,
+      "independent": -1.8626097068812086,
+      "absolute_error": 0.0063236579920484814,
+      "tolerance": 0.001
+    },
+    {
+      "context": 59,
+      "dtype": "float32",
+      "stage": 4,
+      "pair": [
+        "B",
+        "ACDE"
+      ],
+      "field": "priority",
+      "native": -1.8562860488891602,
+      "independent": -1.8626097068812086,
+      "absolute_error": 0.0063236579920484814,
+      "tolerance": 0.001
+    },
+    {
+      "context": 59,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "E",
+        "D"
+      ],
+      "field": "priority",
+      "native": 8.030082890389256,
+      "independent": 8.030084091923078,
+      "absolute_error": 1.201533821770795e-06,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 59,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "E",
+        "C"
+      ],
+      "field": "priority",
+      "native": 8.030082890389256,
+      "independent": 8.030084091923078,
+      "absolute_error": 1.201533821770795e-06,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 59,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "D",
+        "B"
+      ],
+      "field": "priority",
+      "native": 9.437004363589224,
+      "independent": 9.437003929375699,
+      "absolute_error": 4.342135255797075e-07,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 59,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "C",
+        "A"
+      ],
+      "field": "priority",
+      "native": 9.437004363589224,
+      "independent": 9.437003929375699,
+      "absolute_error": 4.342135255797075e-07,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 59,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "B",
+        "A"
+      ],
+      "field": "priority",
+      "native": 9.4370097061703,
+      "independent": 9.437010118209066,
+      "absolute_error": 4.1203876577355913e-07,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 59,
+      "dtype": "float64",
+      "stage": 2,
+      "pair": [
+        "C",
+        "A"
+      ],
+      "field": "priority",
+      "native": 9.437004363589224,
+      "independent": 9.437003929375699,
+      "absolute_error": 4.342135255797075e-07,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 59,
+      "dtype": "float64",
+      "stage": 2,
+      "pair": [
+        "B",
+        "A"
+      ],
+      "field": "priority",
+      "native": 9.4370097061703,
+      "independent": 9.437010118209066,
+      "absolute_error": 4.1203876577355913e-07,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 59,
+      "dtype": "float64",
+      "stage": 3,
+      "pair": [
+        "B",
+        "A"
+      ],
+      "field": "priority",
+      "native": 9.4370097061703,
+      "independent": 9.437010118209066,
+      "absolute_error": 4.1203876577355913e-07,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 60,
+      "dtype": "float32",
+      "stage": 2,
+      "pair": [
+        "A",
+        "CD"
+      ],
+      "field": "priority",
+      "native": -1.8562860488891602,
+      "independent": -1.8626097068812086,
+      "absolute_error": 0.0063236579920484814,
+      "tolerance": 0.001
+    },
+    {
+      "context": 60,
+      "dtype": "float32",
+      "stage": 2,
+      "pair": [
+        "B",
+        "CD"
+      ],
+      "field": "priority",
+      "native": -1.8562860488891602,
+      "independent": -1.8626097068812086,
+      "absolute_error": 0.0063236579920484814,
+      "tolerance": 0.001
+    },
+    {
+      "context": 60,
+      "dtype": "float32",
+      "stage": 3,
+      "pair": [
+        "A",
+        "BCD"
+      ],
+      "field": "priority",
+      "native": -1.8562860488891602,
+      "independent": -1.8626097068812086,
+      "absolute_error": 0.0063236579920484814,
+      "tolerance": 0.001
+    },
+    {
+      "context": 60,
+      "dtype": "float32",
+      "stage": 4,
+      "pair": [
+        "A",
+        "BCDE"
+      ],
+      "field": "priority",
+      "native": -1.8562860488891602,
+      "independent": -1.8626097068812086,
+      "absolute_error": 0.0063236579920484814,
+      "tolerance": 0.001
+    },
+    {
+      "context": 60,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "A",
+        "C"
+      ],
+      "field": "priority",
+      "native": 9.437004363589224,
+      "independent": 9.437003929375699,
+      "absolute_error": 4.342135255797075e-07,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 60,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "A",
+        "B"
+      ],
+      "field": "priority",
+      "native": 9.4370097061703,
+      "independent": 9.437010118209066,
+      "absolute_error": 4.1203876577355913e-07,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 60,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "C",
+        "E"
+      ],
+      "field": "priority",
+      "native": 8.030082890389256,
+      "independent": 8.030084091923078,
+      "absolute_error": 1.201533821770795e-06,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 60,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "E",
+        "D"
+      ],
+      "field": "priority",
+      "native": 8.030082890389256,
+      "independent": 8.030084091923078,
+      "absolute_error": 1.201533821770795e-06,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 60,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "B",
+        "D"
+      ],
+      "field": "priority",
+      "native": 9.437004363589224,
+      "independent": 9.437003929375699,
+      "absolute_error": 4.342135255797075e-07,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 60,
+      "dtype": "float64",
+      "stage": 2,
+      "pair": [
+        "A",
+        "B"
+      ],
+      "field": "priority",
+      "native": 9.4370097061703,
+      "independent": 9.437010118209066,
+      "absolute_error": 4.1203876577355913e-07,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 61,
+      "dtype": "float32",
+      "stage": 1,
+      "pair": [
+        "A",
+        "B"
+      ],
+      "field": "priority",
+      "native": -13.111254692077637,
+      "independent": -13.222320660502877,
+      "absolute_error": 0.11106596842524041,
+      "tolerance": 0.001
+    },
+    {
+      "context": 61,
+      "dtype": "float32",
+      "stage": 3,
+      "pair": [
+        "C",
+        "ABD"
+      ],
+      "field": "priority",
+      "native": -10.02315616607666,
+      "independent": -10.021602434798167,
+      "absolute_error": 0.0015537312784932311,
+      "tolerance": 0.001
+    },
+    {
+      "context": 61,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "A",
+        "B"
+      ],
+      "field": "priority",
+      "native": -13.222969470036873,
+      "independent": -13.222320660502877,
+      "absolute_error": 0.0006488095339953759,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 61,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "A",
+        "C"
+      ],
+      "field": "priority",
+      "native": -9.358387337134877,
+      "independent": -9.358148463624905,
+      "absolute_error": 0.00023887350997142676,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 61,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "A",
+        "D"
+      ],
+      "field": "priority",
+      "native": -5.605214495728812,
+      "independent": -5.605214771062152,
+      "absolute_error": 2.7533334012730393e-07,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 61,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "B",
+        "C"
+      ],
+      "field": "priority",
+      "native": -9.358387337134877,
+      "independent": -9.358148463624905,
+      "absolute_error": 0.00023887350997142676,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 61,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "B",
+        "D"
+      ],
+      "field": "priority",
+      "native": -5.605214495728812,
+      "independent": -5.605214771062152,
+      "absolute_error": 2.7533334012730393e-07,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 61,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "C",
+        "D"
+      ],
+      "field": "priority",
+      "native": -17.93923440923916,
+      "independent": -37.11926826908074,
+      "absolute_error": 19.180033859841583,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 61,
+      "dtype": "float64",
+      "stage": 2,
+      "pair": [
+        "C",
+        "D"
+      ],
+      "field": "priority",
+      "native": -17.93923440923916,
+      "independent": -37.11926826908074,
+      "absolute_error": 19.180033859841583,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 62,
+      "dtype": "float32",
+      "stage": 1,
+      "pair": [
+        "B",
+        "A"
+      ],
+      "field": "priority",
+      "native": -13.111254692077637,
+      "independent": -13.222320660502877,
+      "absolute_error": 0.11106596842524041,
+      "tolerance": 0.001
+    },
+    {
+      "context": 62,
+      "dtype": "float32",
+      "stage": 2,
+      "pair": [
+        "B",
+        "A"
+      ],
+      "field": "priority",
+      "native": -13.111254692077637,
+      "independent": -13.222320660502877,
+      "absolute_error": 0.11106596842524041,
+      "tolerance": 0.001
+    },
+    {
+      "context": 62,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "B",
+        "C"
+      ],
+      "field": "priority",
+      "native": -9.358387337134877,
+      "independent": -9.358148463624905,
+      "absolute_error": 0.00023887350997142676,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 62,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "B",
+        "D"
+      ],
+      "field": "priority",
+      "native": -5.605214495728812,
+      "independent": -5.605214771062152,
+      "absolute_error": 2.7533334012730393e-07,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 62,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "B",
+        "A"
+      ],
+      "field": "priority",
+      "native": -13.222969470036873,
+      "independent": -13.222320660502877,
+      "absolute_error": 0.0006488095339953759,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 62,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "C",
+        "D"
+      ],
+      "field": "priority",
+      "native": -17.93923440923916,
+      "independent": -37.11926826908074,
+      "absolute_error": 19.180033859841583,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 62,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "C",
+        "A"
+      ],
+      "field": "priority",
+      "native": -9.358387337134877,
+      "independent": -9.358148463624905,
+      "absolute_error": 0.00023887350997142676,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 62,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "D",
+        "A"
+      ],
+      "field": "priority",
+      "native": -5.605214495728812,
+      "independent": -5.605214771062152,
+      "absolute_error": 2.7533334012730393e-07,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 62,
+      "dtype": "float64",
+      "stage": 2,
+      "pair": [
+        "B",
+        "A"
+      ],
+      "field": "priority",
+      "native": -13.222969470036873,
+      "independent": -13.222320660502877,
+      "absolute_error": 0.0006488095339953759,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 63,
+      "dtype": "float32",
+      "stage": 1,
+      "pair": [
+        "B",
+        "A"
+      ],
+      "field": "priority",
+      "native": -13.111254692077637,
+      "independent": -13.222320660502877,
+      "absolute_error": 0.11106596842524041,
+      "tolerance": 0.001
+    },
+    {
+      "context": 63,
+      "dtype": "float32",
+      "stage": 2,
+      "pair": [
+        "B",
+        "A"
+      ],
+      "field": "priority",
+      "native": -13.111254692077637,
+      "independent": -13.222320660502877,
+      "absolute_error": 0.11106596842524041,
+      "tolerance": 0.001
+    },
+    {
+      "context": 63,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "D",
+        "C"
+      ],
+      "field": "priority",
+      "native": -17.93923440923916,
+      "independent": -37.11926826908074,
+      "absolute_error": 19.180033859841583,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 63,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "D",
+        "B"
+      ],
+      "field": "priority",
+      "native": -5.605214495728812,
+      "independent": -5.605214771062152,
+      "absolute_error": 2.7533334012730393e-07,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 63,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "D",
+        "A"
+      ],
+      "field": "priority",
+      "native": -5.605214495728812,
+      "independent": -5.605214771062152,
+      "absolute_error": 2.7533334012730393e-07,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 63,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "C",
+        "B"
+      ],
+      "field": "priority",
+      "native": -9.358387337134877,
+      "independent": -9.358148463624905,
+      "absolute_error": 0.00023887350997142676,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 63,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "C",
+        "A"
+      ],
+      "field": "priority",
+      "native": -9.358387337134877,
+      "independent": -9.358148463624905,
+      "absolute_error": 0.00023887350997142676,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 63,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "B",
+        "A"
+      ],
+      "field": "priority",
+      "native": -13.222969470036873,
+      "independent": -13.222320660502877,
+      "absolute_error": 0.0006488095339953759,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 63,
+      "dtype": "float64",
+      "stage": 2,
+      "pair": [
+        "C",
+        "B"
+      ],
+      "field": "priority",
+      "native": -9.358387337134877,
+      "independent": -9.358148463624905,
+      "absolute_error": 0.00023887350997142676,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 63,
+      "dtype": "float64",
+      "stage": 2,
+      "pair": [
+        "C",
+        "A"
+      ],
+      "field": "priority",
+      "native": -9.358387337134877,
+      "independent": -9.358148463624905,
+      "absolute_error": 0.00023887350997142676,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 63,
+      "dtype": "float64",
+      "stage": 2,
+      "pair": [
+        "B",
+        "A"
+      ],
+      "field": "priority",
+      "native": -13.222969470036873,
+      "independent": -13.222320660502877,
+      "absolute_error": 0.0006488095339953759,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 64,
+      "dtype": "float32",
+      "stage": 1,
+      "pair": [
+        "A",
+        "B"
+      ],
+      "field": "priority",
+      "native": -13.111254692077637,
+      "independent": -13.222320660502877,
+      "absolute_error": 0.11106596842524041,
+      "tolerance": 0.001
+    },
+    {
+      "context": 64,
+      "dtype": "float32",
+      "stage": 2,
+      "pair": [
+        "A",
+        "B"
+      ],
+      "field": "priority",
+      "native": -13.111254692077637,
+      "independent": -13.222320660502877,
+      "absolute_error": 0.11106596842524041,
+      "tolerance": 0.001
+    },
+    {
+      "context": 64,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "A",
+        "C"
+      ],
+      "field": "priority",
+      "native": -9.358387337134877,
+      "independent": -9.358148463624905,
+      "absolute_error": 0.00023887350997142676,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 64,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "A",
+        "B"
+      ],
+      "field": "priority",
+      "native": -13.222969470036873,
+      "independent": -13.222320660502877,
+      "absolute_error": 0.0006488095339953759,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 64,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "A",
+        "D"
+      ],
+      "field": "priority",
+      "native": -5.605214495728812,
+      "independent": -5.605214771062152,
+      "absolute_error": 2.7533334012730393e-07,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 64,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "C",
+        "B"
+      ],
+      "field": "priority",
+      "native": -9.358387337134877,
+      "independent": -9.358148463624905,
+      "absolute_error": 0.00023887350997142676,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 64,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "C",
+        "D"
+      ],
+      "field": "priority",
+      "native": -17.93923440923916,
+      "independent": -37.11926826908074,
+      "absolute_error": 19.180033859841583,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 64,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "B",
+        "D"
+      ],
+      "field": "priority",
+      "native": -5.605214495728812,
+      "independent": -5.605214771062152,
+      "absolute_error": 2.7533334012730393e-07,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 64,
+      "dtype": "float64",
+      "stage": 2,
+      "pair": [
+        "A",
+        "B"
+      ],
+      "field": "priority",
+      "native": -13.222969470036873,
+      "independent": -13.222320660502877,
+      "absolute_error": 0.0006488095339953759,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 65,
+      "dtype": "float32",
+      "stage": 1,
+      "pair": [
+        "A",
+        "B"
+      ],
+      "field": "priority",
+      "native": -12.822443008422852,
+      "independent": -12.469977984551608,
+      "absolute_error": 0.35246502387124323,
+      "tolerance": 0.001
+    },
+    {
+      "context": 65,
+      "dtype": "float32",
+      "stage": 3,
+      "pair": [
+        "C",
+        "ABD"
+      ],
+      "field": "priority",
+      "native": -6.535055637359619,
+      "independent": -6.539408959138146,
+      "absolute_error": 0.004353321778526542,
+      "tolerance": 0.001
+    },
+    {
+      "context": 65,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "A",
+        "B"
+      ],
+      "field": "priority",
+      "native": -12.450432582823925,
+      "independent": -12.469977984551608,
+      "absolute_error": 0.019545401727683043,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 65,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "A",
+        "C"
+      ],
+      "field": "priority",
+      "native": -5.85200016847438,
+      "independent": -5.852031846482138,
+      "absolute_error": 3.167800775827345e-05,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 65,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "A",
+        "D"
+      ],
+      "field": "priority",
+      "native": 0.6784874893263522,
+      "independent": 0.6784880444027772,
+      "absolute_error": 5.550764250461526e-07,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 65,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "B",
+        "C"
+      ],
+      "field": "priority",
+      "native": -5.85200016847438,
+      "independent": -5.852031846482138,
+      "absolute_error": 3.167800775827345e-05,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 65,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "B",
+        "D"
+      ],
+      "field": "priority",
+      "native": 0.6784874893263522,
+      "independent": 0.6784880444027772,
+      "absolute_error": 5.550764250461526e-07,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 66,
+      "dtype": "float32",
+      "stage": 1,
+      "pair": [
+        "B",
+        "A"
+      ],
+      "field": "priority",
+      "native": -12.822443008422852,
+      "independent": -12.469977984551608,
+      "absolute_error": 0.35246502387124323,
+      "tolerance": 0.001
+    },
+    {
+      "context": 66,
+      "dtype": "float32",
+      "stage": 2,
+      "pair": [
+        "B",
+        "A"
+      ],
+      "field": "priority",
+      "native": -12.822443008422852,
+      "independent": -12.469977984551608,
+      "absolute_error": 0.35246502387124323,
+      "tolerance": 0.001
+    },
+    {
+      "context": 66,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "B",
+        "C"
+      ],
+      "field": "priority",
+      "native": -5.85200016847438,
+      "independent": -5.852031846482138,
+      "absolute_error": 3.167800775827345e-05,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 66,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "B",
+        "D"
+      ],
+      "field": "priority",
+      "native": 0.6784874893263522,
+      "independent": 0.6784880444027772,
+      "absolute_error": 5.550764250461526e-07,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 66,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "B",
+        "A"
+      ],
+      "field": "priority",
+      "native": -12.450432582823925,
+      "independent": -12.469977984551608,
+      "absolute_error": 0.019545401727683043,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 66,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "C",
+        "A"
+      ],
+      "field": "priority",
+      "native": -5.85200016847438,
+      "independent": -5.852031846482138,
+      "absolute_error": 3.167800775827345e-05,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 66,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "D",
+        "A"
+      ],
+      "field": "priority",
+      "native": 0.6784874893263522,
+      "independent": 0.6784880444027772,
+      "absolute_error": 5.550764250461526e-07,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 66,
+      "dtype": "float64",
+      "stage": 2,
+      "pair": [
+        "B",
+        "A"
+      ],
+      "field": "priority",
+      "native": -12.450432582823925,
+      "independent": -12.469977984551608,
+      "absolute_error": 0.019545401727683043,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 67,
+      "dtype": "float32",
+      "stage": 1,
+      "pair": [
+        "B",
+        "A"
+      ],
+      "field": "priority",
+      "native": -12.822443008422852,
+      "independent": -12.469977984551608,
+      "absolute_error": 0.35246502387124323,
+      "tolerance": 0.001
+    },
+    {
+      "context": 67,
+      "dtype": "float32",
+      "stage": 2,
+      "pair": [
+        "B",
+        "A"
+      ],
+      "field": "priority",
+      "native": -12.822443008422852,
+      "independent": -12.469977984551608,
+      "absolute_error": 0.35246502387124323,
+      "tolerance": 0.001
+    },
+    {
+      "context": 67,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "D",
+        "B"
+      ],
+      "field": "priority",
+      "native": 0.6784874893263522,
+      "independent": 0.6784880444027772,
+      "absolute_error": 5.550764250461526e-07,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 67,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "D",
+        "A"
+      ],
+      "field": "priority",
+      "native": 0.6784874893263522,
+      "independent": 0.6784880444027772,
+      "absolute_error": 5.550764250461526e-07,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 67,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "C",
+        "B"
+      ],
+      "field": "priority",
+      "native": -5.85200016847438,
+      "independent": -5.852031846482138,
+      "absolute_error": 3.167800775827345e-05,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 67,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "C",
+        "A"
+      ],
+      "field": "priority",
+      "native": -5.85200016847438,
+      "independent": -5.852031846482138,
+      "absolute_error": 3.167800775827345e-05,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 67,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "B",
+        "A"
+      ],
+      "field": "priority",
+      "native": -12.450432582823925,
+      "independent": -12.469977984551608,
+      "absolute_error": 0.019545401727683043,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 67,
+      "dtype": "float64",
+      "stage": 2,
+      "pair": [
+        "C",
+        "B"
+      ],
+      "field": "priority",
+      "native": -5.85200016847438,
+      "independent": -5.852031846482138,
+      "absolute_error": 3.167800775827345e-05,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 67,
+      "dtype": "float64",
+      "stage": 2,
+      "pair": [
+        "C",
+        "A"
+      ],
+      "field": "priority",
+      "native": -5.85200016847438,
+      "independent": -5.852031846482138,
+      "absolute_error": 3.167800775827345e-05,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 67,
+      "dtype": "float64",
+      "stage": 2,
+      "pair": [
+        "B",
+        "A"
+      ],
+      "field": "priority",
+      "native": -12.450432582823925,
+      "independent": -12.469977984551608,
+      "absolute_error": 0.019545401727683043,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 68,
+      "dtype": "float32",
+      "stage": 1,
+      "pair": [
+        "A",
+        "B"
+      ],
+      "field": "priority",
+      "native": -12.822443008422852,
+      "independent": -12.469977984551608,
+      "absolute_error": 0.35246502387124323,
+      "tolerance": 0.001
+    },
+    {
+      "context": 68,
+      "dtype": "float32",
+      "stage": 2,
+      "pair": [
+        "A",
+        "B"
+      ],
+      "field": "priority",
+      "native": -12.822443008422852,
+      "independent": -12.469977984551608,
+      "absolute_error": 0.35246502387124323,
+      "tolerance": 0.001
+    },
+    {
+      "context": 68,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "A",
+        "C"
+      ],
+      "field": "priority",
+      "native": -5.85200016847438,
+      "independent": -5.852031846482138,
+      "absolute_error": 3.167800775827345e-05,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 68,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "A",
+        "B"
+      ],
+      "field": "priority",
+      "native": -12.450432582823925,
+      "independent": -12.469977984551608,
+      "absolute_error": 0.019545401727683043,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 68,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "A",
+        "D"
+      ],
+      "field": "priority",
+      "native": 0.6784874893263522,
+      "independent": 0.6784880444027772,
+      "absolute_error": 5.550764250461526e-07,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 68,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "C",
+        "B"
+      ],
+      "field": "priority",
+      "native": -5.85200016847438,
+      "independent": -5.852031846482138,
+      "absolute_error": 3.167800775827345e-05,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 68,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "B",
+        "D"
+      ],
+      "field": "priority",
+      "native": 0.6784874893263522,
+      "independent": 0.6784880444027772,
+      "absolute_error": 5.550764250461526e-07,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 68,
+      "dtype": "float64",
+      "stage": 2,
+      "pair": [
+        "A",
+        "B"
+      ],
+      "field": "priority",
+      "native": -12.450432582823925,
+      "independent": -12.469977984551608,
+      "absolute_error": 0.019545401727683043,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 69,
+      "dtype": "float32",
+      "stage": 1,
+      "pair": [
+        "A",
+        "B"
+      ],
+      "field": "priority",
+      "native": -80.5666732788086,
+      "independent": -12.46909492145319,
+      "absolute_error": 68.0975783573554,
+      "tolerance": 0.001
+    },
+    {
+      "context": 69,
+      "dtype": "float32",
+      "stage": 1,
+      "pair": [
+        "A",
+        "C"
+      ],
+      "field": "priority",
+      "native": -3.0602540969848633,
+      "independent": -3.1153634556368015,
+      "absolute_error": 0.05510935865193822,
+      "tolerance": 0.001
+    },
+    {
+      "context": 69,
+      "dtype": "float32",
+      "stage": 1,
+      "pair": [
+        "B",
+        "C"
+      ],
+      "field": "priority",
+      "native": -3.0602540969848633,
+      "independent": -3.1153634556368015,
+      "absolute_error": 0.05510935865193822,
+      "tolerance": 0.001
+    },
+    {
+      "context": 69,
+      "dtype": "float32",
+      "stage": 2,
+      "pair": [
+        "C",
+        "AB"
+      ],
+      "field": "priority",
+      "native": -3.0602540969848633,
+      "independent": -3.1153634556368015,
+      "absolute_error": 0.05510935865193822,
+      "tolerance": 0.001
+    },
+    {
+      "context": 69,
+      "dtype": "float32",
+      "stage": 3,
+      "pair": [
+        "C",
+        "ABD"
+      ],
+      "field": "priority",
+      "native": -3.753398895263672,
+      "independent": -3.8084889759452896,
+      "absolute_error": 0.05509008068161769,
+      "tolerance": 0.001
+    },
+    {
+      "context": 69,
+      "dtype": "float32",
+      "stage": 4,
+      "pair": [
+        "ABD",
+        "CE"
+      ],
+      "field": "priority",
+      "native": -2.9061059951782227,
+      "independent": -2.892224236301125,
+      "absolute_error": 0.013881758877097639,
+      "tolerance": 0.001
+    },
+    {
+      "context": 69,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "A",
+        "B"
+      ],
+      "field": "priority",
+      "native": -9.971346719372491,
+      "independent": -12.46909492145319,
+      "absolute_error": 2.4977482020806985,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 69,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "A",
+        "C"
+      ],
+      "field": "priority",
+      "native": -3.0894886439901814,
+      "independent": -3.1153634556368015,
+      "absolute_error": 0.02587481164662009,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 69,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "A",
+        "D"
+      ],
+      "field": "priority",
+      "native": 6.238324879732442,
+      "independent": 6.238324632072956,
+      "absolute_error": 2.476594858080716e-07,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 69,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "B",
+        "C"
+      ],
+      "field": "priority",
+      "native": -3.0894886439901814,
+      "independent": -3.1153634556368015,
+      "absolute_error": 0.02587481164662009,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 69,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "B",
+        "D"
+      ],
+      "field": "priority",
+      "native": 6.238324879732442,
+      "independent": 6.238324632072956,
+      "absolute_error": 2.476594858080716e-07,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 70,
+      "dtype": "float32",
+      "stage": 1,
+      "pair": [
+        "B",
+        "C"
+      ],
+      "field": "priority",
+      "native": -3.0602540969848633,
+      "independent": -3.1153634556368015,
+      "absolute_error": 0.05510935865193822,
+      "tolerance": 0.001
+    },
+    {
+      "context": 70,
+      "dtype": "float32",
+      "stage": 1,
+      "pair": [
+        "B",
+        "A"
+      ],
+      "field": "priority",
+      "native": -80.5666732788086,
+      "independent": -12.46909492145319,
+      "absolute_error": 68.0975783573554,
+      "tolerance": 0.001
+    },
+    {
+      "context": 70,
+      "dtype": "float32",
+      "stage": 1,
+      "pair": [
+        "C",
+        "A"
+      ],
+      "field": "priority",
+      "native": -3.0602540969848633,
+      "independent": -3.1153634556368015,
+      "absolute_error": 0.05510935865193822,
+      "tolerance": 0.001
+    },
+    {
+      "context": 70,
+      "dtype": "float32",
+      "stage": 2,
+      "pair": [
+        "C",
+        "AB"
+      ],
+      "field": "priority",
+      "native": -3.0602540969848633,
+      "independent": -3.1153634556368015,
+      "absolute_error": 0.05510935865193822,
+      "tolerance": 0.001
+    },
+    {
+      "context": 70,
+      "dtype": "float32",
+      "stage": 3,
+      "pair": [
+        "AB",
+        "CD"
+      ],
+      "field": "priority",
+      "native": -3.0602540969848633,
+      "independent": -3.1153634556368015,
+      "absolute_error": 0.05510935865193822,
+      "tolerance": 0.001
+    },
+    {
+      "context": 70,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "B",
+        "C"
+      ],
+      "field": "priority",
+      "native": -3.0894886439901814,
+      "independent": -3.1153634556368015,
+      "absolute_error": 0.02587481164662009,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 70,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "B",
+        "D"
+      ],
+      "field": "priority",
+      "native": 6.238324879732442,
+      "independent": 6.238324632072956,
+      "absolute_error": 2.476594858080716e-07,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 70,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "B",
+        "A"
+      ],
+      "field": "priority",
+      "native": -9.971346719372491,
+      "independent": -12.46909492145319,
+      "absolute_error": 2.4977482020806985,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 70,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "C",
+        "A"
+      ],
+      "field": "priority",
+      "native": -3.0894886439901814,
+      "independent": -3.1153634556368015,
+      "absolute_error": 0.02587481164662009,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 70,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "D",
+        "A"
+      ],
+      "field": "priority",
+      "native": 6.238324879732442,
+      "independent": 6.238324632072956,
+      "absolute_error": 2.476594858080716e-07,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 71,
+      "dtype": "float32",
+      "stage": 1,
+      "pair": [
+        "C",
+        "B"
+      ],
+      "field": "priority",
+      "native": -3.0602540969848633,
+      "independent": -3.1153634556368015,
+      "absolute_error": 0.05510935865193822,
+      "tolerance": 0.001
+    },
+    {
+      "context": 71,
+      "dtype": "float32",
+      "stage": 1,
+      "pair": [
+        "C",
+        "A"
+      ],
+      "field": "priority",
+      "native": -3.0602540969848633,
+      "independent": -3.1153634556368015,
+      "absolute_error": 0.05510935865193822,
+      "tolerance": 0.001
+    },
+    {
+      "context": 71,
+      "dtype": "float32",
+      "stage": 1,
+      "pair": [
+        "B",
+        "A"
+      ],
+      "field": "priority",
+      "native": -80.5666732788086,
+      "independent": -12.46909492145319,
+      "absolute_error": 68.0975783573554,
+      "tolerance": 0.001
+    },
+    {
+      "context": 71,
+      "dtype": "float32",
+      "stage": 2,
+      "pair": [
+        "C",
+        "B"
+      ],
+      "field": "priority",
+      "native": -3.0602540969848633,
+      "independent": -3.1153634556368015,
+      "absolute_error": 0.05510935865193822,
+      "tolerance": 0.001
+    },
+    {
+      "context": 71,
+      "dtype": "float32",
+      "stage": 2,
+      "pair": [
+        "C",
+        "A"
+      ],
+      "field": "priority",
+      "native": -3.0602540969848633,
+      "independent": -3.1153634556368015,
+      "absolute_error": 0.05510935865193822,
+      "tolerance": 0.001
+    },
+    {
+      "context": 71,
+      "dtype": "float32",
+      "stage": 2,
+      "pair": [
+        "B",
+        "A"
+      ],
+      "field": "priority",
+      "native": -80.5666732788086,
+      "independent": -12.46909492145319,
+      "absolute_error": 68.0975783573554,
+      "tolerance": 0.001
+    },
+    {
+      "context": 71,
+      "dtype": "float32",
+      "stage": 3,
+      "pair": [
+        "C",
+        "A"
+      ],
+      "field": "priority",
+      "native": -3.0602540969848633,
+      "independent": -3.1153634556368015,
+      "absolute_error": 0.05510935865193822,
+      "tolerance": 0.001
+    },
+    {
+      "context": 71,
+      "dtype": "float32",
+      "stage": 3,
+      "pair": [
+        "A",
+        "BDE"
+      ],
+      "field": "priority",
+      "native": -2.708279609680176,
+      "independent": -2.7099055676937223,
+      "absolute_error": 0.0016259580135464802,
+      "tolerance": 0.001
+    },
+    {
+      "context": 71,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "D",
+        "B"
+      ],
+      "field": "priority",
+      "native": 6.238324879732442,
+      "independent": 6.238324632072956,
+      "absolute_error": 2.476594858080716e-07,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 71,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "D",
+        "A"
+      ],
+      "field": "priority",
+      "native": 6.238324879732442,
+      "independent": 6.238324632072956,
+      "absolute_error": 2.476594858080716e-07,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 71,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "C",
+        "B"
+      ],
+      "field": "priority",
+      "native": -3.0894886439901814,
+      "independent": -3.1153634556368015,
+      "absolute_error": 0.02587481164662009,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 71,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "C",
+        "A"
+      ],
+      "field": "priority",
+      "native": -3.0894886439901814,
+      "independent": -3.1153634556368015,
+      "absolute_error": 0.02587481164662009,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 71,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "B",
+        "A"
+      ],
+      "field": "priority",
+      "native": -9.971346719372491,
+      "independent": -12.46909492145319,
+      "absolute_error": 2.4977482020806985,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 71,
+      "dtype": "float64",
+      "stage": 2,
+      "pair": [
+        "C",
+        "B"
+      ],
+      "field": "priority",
+      "native": -3.0894886439901814,
+      "independent": -3.1153634556368015,
+      "absolute_error": 0.02587481164662009,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 71,
+      "dtype": "float64",
+      "stage": 2,
+      "pair": [
+        "C",
+        "A"
+      ],
+      "field": "priority",
+      "native": -3.0894886439901814,
+      "independent": -3.1153634556368015,
+      "absolute_error": 0.02587481164662009,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 71,
+      "dtype": "float64",
+      "stage": 2,
+      "pair": [
+        "B",
+        "A"
+      ],
+      "field": "priority",
+      "native": -9.971346719372491,
+      "independent": -12.46909492145319,
+      "absolute_error": 2.4977482020806985,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 71,
+      "dtype": "float64",
+      "stage": 3,
+      "pair": [
+        "C",
+        "A"
+      ],
+      "field": "priority",
+      "native": -3.0894886439901814,
+      "independent": -3.1153634556368015,
+      "absolute_error": 0.02587481164662009,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 72,
+      "dtype": "float32",
+      "stage": 1,
+      "pair": [
+        "A",
+        "C"
+      ],
+      "field": "priority",
+      "native": -3.0602540969848633,
+      "independent": -3.1153634556368015,
+      "absolute_error": 0.05510935865193822,
+      "tolerance": 0.001
+    },
+    {
+      "context": 72,
+      "dtype": "float32",
+      "stage": 1,
+      "pair": [
+        "A",
+        "B"
+      ],
+      "field": "priority",
+      "native": -80.5666732788086,
+      "independent": -12.46909492145319,
+      "absolute_error": 68.0975783573554,
+      "tolerance": 0.001
+    },
+    {
+      "context": 72,
+      "dtype": "float32",
+      "stage": 1,
+      "pair": [
+        "C",
+        "B"
+      ],
+      "field": "priority",
+      "native": -3.0602540969848633,
+      "independent": -3.1153634556368015,
+      "absolute_error": 0.05510935865193822,
+      "tolerance": 0.001
+    },
+    {
+      "context": 72,
+      "dtype": "float32",
+      "stage": 2,
+      "pair": [
+        "C",
+        "AB"
+      ],
+      "field": "priority",
+      "native": -3.0602540969848633,
+      "independent": -3.1153634556368015,
+      "absolute_error": 0.05510935865193822,
+      "tolerance": 0.001
+    },
+    {
+      "context": 72,
+      "dtype": "float32",
+      "stage": 3,
+      "pair": [
+        "AB",
+        "CD"
+      ],
+      "field": "priority",
+      "native": -3.0602540969848633,
+      "independent": -3.1153634556368015,
+      "absolute_error": 0.05510935865193822,
+      "tolerance": 0.001
+    },
+    {
+      "context": 72,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "A",
+        "C"
+      ],
+      "field": "priority",
+      "native": -3.0894886439901814,
+      "independent": -3.1153634556368015,
+      "absolute_error": 0.02587481164662009,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 72,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "A",
+        "B"
+      ],
+      "field": "priority",
+      "native": -9.971346719372491,
+      "independent": -12.46909492145319,
+      "absolute_error": 2.4977482020806985,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 72,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "A",
+        "D"
+      ],
+      "field": "priority",
+      "native": 6.238324879732442,
+      "independent": 6.238324632072956,
+      "absolute_error": 2.476594858080716e-07,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 72,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "C",
+        "B"
+      ],
+      "field": "priority",
+      "native": -3.0894886439901814,
+      "independent": -3.1153634556368015,
+      "absolute_error": 0.02587481164662009,
+      "tolerance": 1e-07
+    },
+    {
+      "context": 72,
+      "dtype": "float64",
+      "stage": 1,
+      "pair": [
+        "B",
+        "D"
+      ],
+      "field": "priority",
+      "native": 6.238324879732442,
+      "independent": 6.238324632072956,
+      "absolute_error": 2.476594858080716e-07,
+      "tolerance": 1e-07
+    }
+  ],
+  "ward_exact_minimum_mismatches": [],
+  "finite_active_priority_order_mismatches": [
+    {
+      "context": 7,
+      "dtype": "float32",
+      "stage": 2,
+      "selected": -83.91388702392578,
+      "minimum_active_priority": -84.71658325195312,
+      "note": "Native heap may retain effects of earlier NaN entries, including inactive candidates; finite active entries do not restore heap ordering."
+    },
+    {
+      "context": 27,
+      "dtype": "float64",
+      "stage": 2,
+      "selected": -7.1907385996510005,
+      "minimum_active_priority": -9.70855520049886,
+      "note": "Native heap may retain effects of earlier NaN entries, including inactive candidates; finite active entries do not restore heap ordering."
+    },
+    {
+      "context": 27,
+      "dtype": "float64",
+      "stage": 3,
+      "selected": -5.9578667439201105,
+      "minimum_active_priority": -6.315212240026444,
+      "note": "Native heap may retain effects of earlier NaN entries, including inactive candidates; finite active entries do not restore heap ordering."
+    },
+    {
+      "context": 31,
+      "dtype": "float32",
+      "stage": 2,
+      "selected": -1.3639920949935913,
+      "minimum_active_priority": -6.247827529907227,
+      "note": "Native heap may retain effects of earlier NaN entries, including inactive candidates; finite active entries do not restore heap ordering."
+    },
+    {
+      "context": 31,
+      "dtype": "float32",
+      "stage": 3,
+      "selected": -0.004590749740600586,
+      "minimum_active_priority": -0.08644628524780273,
+      "note": "Native heap may retain effects of earlier NaN entries, including inactive candidates; finite active entries do not restore heap ordering."
+    },
+    {
+      "context": 31,
+      "dtype": "float64",
+      "stage": 2,
+      "selected": -1.3639938503320095,
+      "minimum_active_priority": -6.247375296055779,
+      "note": "Native heap may retain effects of earlier NaN entries, including inactive candidates; finite active entries do not restore heap ordering."
+    },
+    {
+      "context": 31,
+      "dtype": "float64",
+      "stage": 3,
+      "selected": -0.004589661749005991,
+      "minimum_active_priority": -0.08644667675467699,
+      "note": "Native heap may retain effects of earlier NaN entries, including inactive candidates; finite active entries do not restore heap ordering."
+    },
+    {
+      "context": 35,
+      "dtype": "float32",
+      "stage": 2,
+      "selected": 2.4099602699279785,
+      "minimum_active_priority": -3.390486717224121,
+      "note": "Native heap may retain effects of earlier NaN entries, including inactive candidates; finite active entries do not restore heap ordering."
+    },
+    {
+      "context": 35,
+      "dtype": "float64",
+      "stage": 2,
+      "selected": 2.4099883336020707,
+      "minimum_active_priority": -3.4030382376534813,
+      "note": "Native heap may retain effects of earlier NaN entries, including inactive candidates; finite active entries do not restore heap ordering."
+    },
+    {
+      "context": 66,
+      "dtype": "float64",
+      "stage": 3,
+      "selected": -5.094836439613458,
+      "minimum_active_priority": -5.852031846482138,
+      "note": "Native heap may retain effects of earlier NaN entries, including inactive candidates; finite active entries do not restore heap ordering."
+    },
+    {
+      "context": 71,
+      "dtype": "float32",
+      "stage": 2,
+      "selected": 5.545435905456543,
+      "minimum_active_priority": -80.5666732788086,
+      "note": "Native heap may retain effects of earlier NaN entries, including inactive candidates; finite active entries do not restore heap ordering."
+    },
+    {
+      "context": 71,
+      "dtype": "float32",
+      "stage": 3,
+      "selected": -2.708279609680176,
+      "minimum_active_priority": -3.0602540969848633,
+      "note": "Native heap may retain effects of earlier NaN entries, including inactive candidates; finite active entries do not restore heap ordering."
+    },
+    {
+      "context": 71,
+      "dtype": "float64",
+      "stage": 2,
+      "selected": 5.545437354959231,
+      "minimum_active_priority": -9.971346719372491,
+      "note": "Native heap may retain effects of earlier NaN entries, including inactive candidates; finite active entries do not restore heap ordering."
+    },
+    {
+      "context": 71,
+      "dtype": "float64",
+      "stage": 3,
+      "selected": -2.7099055676937223,
+      "minimum_active_priority": -3.0894886439901814,
+      "note": "Native heap may retain effects of earlier NaN entries, including inactive candidates; finite active entries do not restore heap ordering."
+    }
+  ],
+  "scope": "Mismatch observations are retained scientific findings, not passing primitive numerical comparisons. Native unsupported values are flagged, never declared valid.",
+  "seconds": 0.21735929200076498
+}

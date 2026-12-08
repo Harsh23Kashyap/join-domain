@@ -1,0 +1,64 @@
+{
+  "analytic": {
+    "count": 7,
+    "passed": true
+  },
+  "invalid_inputs_rejected": [
+    "boolean_id",
+    "negative_id",
+    "zero_id",
+    "box_count",
+    "duplicate_stable_id",
+    "negative_width",
+    "zero_width",
+    "dimensions",
+    "order_duplicate",
+    "cutoff",
+    "score",
+    "nonrational"
+  ],
+  "planted_corruptions": [
+    {
+      "name": "hard_gap",
+      "rejected": true,
+      "case_hash_refreshed": true
+    },
+    {
+      "name": "hard_selected_time",
+      "rejected": true,
+      "case_hash_refreshed": true
+    },
+    {
+      "name": "weakness_auc",
+      "rejected": true,
+      "case_hash_refreshed": true
+    },
+    {
+      "name": "native_primitive_domain_flag",
+      "rejected": true,
+      "case_hash_refreshed": true
+    },
+    {
+      "name": "native_chosen_priority",
+      "rejected": true,
+      "case_hash_refreshed": true
+    },
+    {
+      "name": "fallback_gate",
+      "rejected": true,
+      "case_hash_refreshed": true
+    },
+    {
+      "name": "fallback_partition",
+      "rejected": true,
+      "case_hash_refreshed": true
+    },
+    {
+      "name": "ward_mean",
+      "rejected": true,
+      "case_hash_refreshed": true
+    }
+  ],
+  "originals_preserved": true,
+  "seconds": 0.3591337499965448
+}

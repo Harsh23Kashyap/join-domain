@@ -1,0 +1,8 @@
+{
+  "cases": 72,
+  "native_candidate_records": 2880,
+  "all_complete_scientific_records_match": true,
+  "all_wrapper_hashes_verified": true,
+  "native_nonfinite_strings_preserved": true,
+  "browser_scientific_computation": "None; saved traces and numeric display only"
+}

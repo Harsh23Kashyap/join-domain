@@ -1,0 +1,19 @@
+{
+  "passed": true,
+  "native_browser_download": true,
+  "selection": {
+    "context": 27,
+    "method": "native64",
+    "stage": 2,
+    "view": "audit",
+    "pair": "B+DE",
+    "node": "AB"
+  },
+  "complete_case_equal": true,
+  "all_fetched_hashes_match": true,
+  "csv_rows": 20,
+  "csv_columns": 15,
+  "all_csv_fields_match": true,
+  "json_sha256": "f84404b3859407e33b570c12a361bb26f357c2c269746efc945b6236a530521c",
+  "csv_sha256": "b2da477f3e3d689c23a311c1f31f99fb04b559d0b60c9b8f8a14229c91c4d490"
+}

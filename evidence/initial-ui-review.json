@@ -1,0 +1,16 @@
+{
+  "phone_width": 390,
+  "issues": [
+    "Nested box IDs overprint at center",
+    "Negative y labels clipped at SVG left edge",
+    "Caption claimed hard bounding outline not yet drawn",
+    "Candidate deep link plus signs need percent encoding"
+  ],
+  "fixes": [
+    "Corner-position IDs with duplicate offsets",
+    "Move plot and tick labels right",
+    "Draw actual selected-member hard bounding outline and label it",
+    "Encode candidate deep-link value; preserve exact IDs",
+    "Add full exact authored-corner table"
+  ]
+}
