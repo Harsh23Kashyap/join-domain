@@ -1,0 +1,1 @@
+{"active_candidate_records":2880,"contexts":72,"dtype_tree_differences":15,"gate_switches":144,"hard_fallback_merges":576,"hard_order_scale_invariance":true,"native_complete":144,"native_exceptions":0,"native_runs":144,"order_variable_groups":{"float32":18,"float64":15},"runs_with_selected_unsupported_merge":112,"runs_with_unsupported_candidate":144,"unsupported_candidates":1470}
