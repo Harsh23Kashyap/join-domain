@@ -1,0 +1,22 @@
+{
+  "contexts": 72,
+  "evaluation_scored": false,
+  "files": {
+    "PROTOCOL.md": "21e3f3829ad95138d3d77c13a6b60aa7f02d097aafd88d3bba6296d81bc38b86",
+    "inputs/cohort.json": "a03331ab746664e155b624e4b26af04a31697f80469423c57e739345df7b8f60"
+  },
+  "native_executed": false,
+  "paper_sha256": "88036c24645db6e5bdb44236eb8970410fc9a0b9248a9b22dad96db7b256b4ee",
+  "upstream_commit": "44c5185bdc27d161b683f9bdf0da383b9362c7f2",
+  "upstream_files": {
+    "LICENSE.md": "b1d2870f1a00e4d7f56576e5f0870cba109e041f8af66866cf5b499478e654e7",
+    "README.md": "b2d1b5cfc6c53cac8fc22aa1f31eabdefe0d56d9c584ae1dcb3b7ad2268194d9",
+    "box/box_wrapper.py": "bd94f54107e76c69f4ba96dd27585f631ff5c7f4b560383dfc6fb9fbeedcbefe",
+    "box/utils.py": "eea2a89be201c7a7453bb79a6df132b9a8c7eaeef8c116cc6ec054be306afd60",
+    "box_similarity.py": "085a459fc0093857cc45beb3f95c04bdcc5fa13d4abe36fa95595ad36bf5cda8",
+    "evaluation/get_complete_eval.py": "3ab4afd9cb26ecff45659c490be9d362ece4d40216fec1d4d503dc5e894d109a",
+    "hierarchical_clustering/hierarchical_clustering.py": "41f46b4a42b342a1c5dd4de2911d3427d2d9c9a31aac1b2b18ff4f19c075a1d7",
+    "hierarchical_clustering/hierarchical_clustering_vector.py": "74745fa29cb39a5bac0847904db7cc84d5f2203a259078ebf8d029ff6f74c9e7",
+    "pyproject.toml": "941e7c0c9c5675e4bb41ca27dc2044bdcec346500197648c2c67392b3c3fc17f"
+  }
+}
